@@ -8,7 +8,10 @@ The public dataset is a Git submodule pinned to
 `a66dec902ecf72d614bd96a3fa0d4ded857ffef7`: 49 tasks, comprising 18 Go,
 16 Python, and 15 PHP tasks. Each run gives each task one fresh agent attempt.
 The first submitted GPT-6 Luna baseline passed 23/49 locally; the user reported a
-challenge score of **0.449**. See [the experiment ledger](experiments/README.md).
+challenge score of **0.449**. The latest verification/retry experiment received a
+user-reported online score of **0.4082** (20/49), two tasks below the first online
+baseline. See [the experiment ledger](experiments/README.md) for local grading
+differences and provenance.
 
 ## Server setup
 

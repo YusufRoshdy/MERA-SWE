@@ -44,6 +44,21 @@ a new configuration and preserve the laptop configuration as provenance. Do not
 retry Luna or substitute a regrade trial for the original model attempt. A fresh
 server clone alone cannot access the laptop's ignored artifacts.
 
+An ignored private transfer ZIP, `artifacts/php-003-grading-handoff.zip`, contains
+the original single trial, the replay task adapter, and content hashes. Transfer
+it privately, then run:
+
+```bash
+unzip php-003-grading-handoff.zip -d artifacts/php-003
+uv run --locked python scripts/replay_saved_patch.py \
+  --bundle artifacts/php-003 --run-id server-grade-001
+```
+
+This helper verifies the transferred hashes, creates a new native grading trial,
+and uses the original 3600-second grading limit by default. It does not use `.env`
+or call Luna. Grade results go inside the bundle's `grading-results/` directory.
+Do not give this grading bundle to a solving agent; it includes verifier inputs.
+
 The first submitted baseline and its ZIP are also retained locally; their reported
 challenge score was 0.449. The source repository contains their ledger entries,
 not their raw outputs or credentials.

@@ -224,9 +224,11 @@ def summarize(run):
         data = json.loads(p.read_text())
         reward = (data.get('verifier_result') or {}).get('rewards', {}).get('reward')
         error = (data.get('exception_info') or {}).get('exception_type')
+        valid_reward = type(reward) in (int, float) and reward in (0, 1)
         rows.append({'task': data['task_name'].split('/')[-1], 'trial': p.parent.name,
                      'reward': reward, 'exception_type': error,
-                     'evaluated': bool(data.get('finished_at') and not error and reward in (0, 1))})
+                     'evaluated': bool(data.get('finished_at') and error in (None, 'AgentTimeoutError')
+                                       and valid_reward)})
     names = manifest['tasks']
     counts = Counter(row['task'] for row in rows)
     root_result = json.loads((job / 'result.json').read_text()) if (job / 'result.json').is_file() else {}
@@ -327,7 +329,11 @@ def resume_audit(job):
             raise ValueError('Incomplete trial has ambiguous model provenance; automatic resume refused.')
         data = json.loads(result.read_text())
         error = data.get('exception_info')
-        if not error:
+        reward = (data.get('verifier_result') or {}).get('rewards', {}).get('reward')
+        graded_timeout = (error and error.get('exception_type') == 'AgentTimeoutError'
+                         and data.get('finished_at') and type(reward) in (int, float)
+                         and reward in (0, 1))
+        if not error or graded_timeout:
             retained[trial.name] = fingerprint(trial)
             continue
         usage = data.get('agent_result') or {}

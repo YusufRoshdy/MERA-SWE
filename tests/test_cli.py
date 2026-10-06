@@ -92,3 +92,23 @@ def test_incomplete_run_has_no_score(tmp_path):
     assert summary['resolved'] == 1
     assert summary['evaluation_complete'] is False
     assert summary['pass_at_1'] is None
+
+
+def test_bounded_agent_timeout_with_completed_grading_is_retained(tmp_path):
+    run = tmp_path / 'bounded'
+    job = run / 'jobs/bounded'
+    job.mkdir(parents=True)
+    (run / 'manifest.json').write_text(json.dumps({'tasks': ['go-001']}))
+    (job / 'config.json').write_text('{}')
+    (job / 'result.json').write_text(json.dumps({'finished_at': '2026-10-06T00:00:00Z'}))
+    completed = trial(job, 'bounded-agent', task_name='swemera/go-001',
+                      finished_at='2026-10-06T00:00:00Z', agent_execution={'started_at': '2026-10-05T23:00:00Z'},
+                      exception_info={'exception_type': 'AgentTimeoutError'},
+                      verifier_result={'rewards': {'reward': 0}})
+    summary = cli.summarize(run)
+    assert summary['evaluation_complete'] is True
+    assert summary['pass_at_1'] == 0
+    trial(job, 'setup', exception_info={'exception_type': 'AgentSetupTimeoutError'})
+    audit = cli.resume_audit(job)
+    assert audit['retained_files'][completed.name] == cli.fingerprint(completed)
+    assert len(audit['failed']) == 1

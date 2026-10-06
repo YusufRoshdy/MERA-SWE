@@ -1,0 +1,3 @@
+run_id,model,agent,harness,attempts,concurrency,model_attempts,officially_evaluated,local_passes,local_pass_at_1,user_reported_challenge_score,status
+exp-002-luna-api-baseline,gpt-6-luna,mini-swe-agent-2.4.6,harbor-0.22.0,1,1,49,49,23,0.4693877551,0.449,submitted
+exp-005-luna-verified-parallel,gpt-6-luna,mini-swe-agent-2.4.6-verified,harbor-0.22.0,1,8,49,48,19,,,grader_timeout_pending_replay

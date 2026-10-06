@@ -1,0 +1,21 @@
+{
+  "schema_version": "evidence-design-1",
+  "status": "template_not_observation",
+  "claim_id": null,
+  "claim": null,
+  "origin_type": null,
+  "epistemic_status": "unresolved",
+  "requirement_ids": [],
+  "source_references": [],
+  "source_version_hashes": {},
+  "environment_fingerprint": null,
+  "preconditions": [],
+  "supporting_event_ids": [],
+  "contradicting_event_ids": [],
+  "dependent_edit_ids": [],
+  "invalidation_conditions": [],
+  "proposed_falsifying_check": null,
+  "estimated_check_cost": {"seconds": null, "tokens": null},
+  "last_checked_at": null,
+  "notes": "Model inference must be distinguishable from observed tool output. A source edit may invalidate earlier evidence."
+}

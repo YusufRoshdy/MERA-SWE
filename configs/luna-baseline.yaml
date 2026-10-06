@@ -1,0 +1,12 @@
+# Native Mini prompt; infrastructure versions match the verified profile.
+model: gpt-6-luna
+provider: litellm
+verified: false
+concurrency: 8
+reasoning_effort: medium
+max_output_tokens: 16384
+cost_limit_usd: 0.60
+agent_timeout_sec: 3600
+setup_timeout_sec: 3600
+verifier_timeout_sec: 3600
+model_retry_attempts: 15

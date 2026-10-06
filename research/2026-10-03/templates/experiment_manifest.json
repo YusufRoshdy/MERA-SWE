@@ -1,0 +1,21 @@
+{
+  "schema_version": "research-design-1",
+  "status": "template_not_executed",
+  "run_id": null,
+  "hypothesis": null,
+  "primary_endpoint": "resolved_task_rate_under_fixed_budget",
+  "comparison_config_id": null,
+  "config_id": null,
+  "code_commit": null,
+  "prompt_sha256": null,
+  "model": {"provider": null, "requested_id": null, "returned_version": null, "reasoning_setting": null, "sampling_setting": null},
+  "harness": {"name": "Harbor", "version": "0.22.0", "agent": null, "agent_revision": null},
+  "dataset": {"name": null, "version": null, "split": null, "task_ids": [], "task_digests": {}, "repository_overlap_audit": null, "exposure_log": null},
+  "policy": {"attempts_per_task": 1, "internal_candidate_search": false, "cross_task_memory": false, "organizer_clarification_reference": null},
+  "budget": {"agent_timeout_sec": 3600, "token_cap": null, "money_cap": null, "currency": null, "concurrency": null},
+  "environment": {"host_architecture": null, "container_architecture": "linux/amd64", "container_digests": {}, "network_policy": null, "tool_versions": {}},
+  "observed": {"started_at": null, "finished_at": null, "task_count": null, "resolved_count": null, "infra_failure_count": null, "cost": null, "currency": null, "input_tokens": null, "output_tokens": null, "cached_tokens": null},
+  "artifacts": {"original_harbor_job": null, "trajectory_paths": [], "paired_outcomes": null, "failure_annotations": null, "submission_archive": null, "sha256": null},
+  "deviations_from_plan": [],
+  "notes": "Null means unmeasured or not configured, never zero. This file is a template, not an experiment result."
+}

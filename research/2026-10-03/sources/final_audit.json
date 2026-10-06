@@ -1,0 +1,18 @@
+{
+  "scope": "Structural/archival checks only; substantive claims also require human/model source review documented in RESEARCH_METHOD_AND_AUDIT.md",
+  "missing_files": [],
+  "broken_local_links": [],
+  "invalid_json": [],
+  "unrendered_citations": [],
+  "pdf_provenance_errors": [],
+  "valid_pdf_files": 66,
+  "validated_pdf_pages": 1566,
+  "json_file_count": 37,
+  "markdown_file_count": 22,
+  "source_records": 76,
+  "canonical_source_families": 73,
+  "future_dated_records": [],
+  "upstream_checkout_clean": true,
+  "upstream_status_error": null,
+  "passed": true
+}

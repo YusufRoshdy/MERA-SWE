@@ -1,0 +1,5209 @@
+{
+  "schema_version": "1.0",
+  "research_date": "2026-10-03",
+  "input_files": [
+    "sources/root.json",
+    "sources/classical.json",
+    "sources/architectures.json",
+    "sources/verification.json",
+    "sources/training_evaluation.json"
+  ],
+  "source_record_count": 76,
+  "entry_count": 73,
+  "arxiv_entry_count": 58,
+  "policy": {
+    "deduplication": "ArXiv base identifier with vN suffix removed; source record identities and all explicit referenced versions retained. Non-arXiv sources remain separate.",
+    "arxiv_authors_and_title": "Primary arXiv citation metadata, with documented corrections from the inspected paper author block when metadata is malformed; no inferred authors.",
+    "arxiv_dates": "citation_date is first submission; citation_online_date is separate revision date. Research cutoff applies.",
+    "non_arxiv_papers": "Three classical paper records verified directly from existing PDF author blocks, publication footers and PDF metadata.",
+    "other_web_resources": "Retained as @misc without unverified authors or publication dates; input title and primary URL retained.",
+    "unavailable": "Retain auditable source record with author/date omitted; list fetch errors.",
+    "bibtex_encoding": "UTF-8 names; reserved BibTeX characters escaped; title capitalization protected."
+  },
+  "entries": [
+    {
+      "bibtex_key": "arxiv2507_11059",
+      "arxiv_id": "2507.11059",
+      "source_records": [
+        {
+          "source_file": "sources/root.json",
+          "id": "swe_mera_2025",
+          "title": "SWE-MERA: A Dynamic Benchmark for Agenticly Evaluating Large Language Models on Software Engineering Tasks",
+          "year": 2025,
+          "date": "2025-07-15",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2507.11059",
+          "pdf_url": "https://arxiv.org/pdf/2507.11059v1",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "SWE-MERA: A Dynamic Benchmark for Agenticly Evaluating Large Language Models on Software Engineering Tasks",
+      "url": "https://arxiv.org/abs/2507.11059",
+      "authors": [
+        "Adamenko, Pavel",
+        "Ivanov, Mikhail",
+        "Valeev, Aidar",
+        "Levichev, Rodion",
+        "Zadorozhny, Pavel",
+        "Lopatin, Ivan",
+        "Babaev, Dmitry",
+        "Fenogenova, Alena",
+        "Malykh, Valentin"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: swe_mera_2025. Referenced explicit arXiv versions: v1. First arXiv submission: 2025-07-15. Metadata revision date: 2026-07-11. Metadata page latest version: v3.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-07-15",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-07-11",
+      "latest_version_in_submission_history": "v3",
+      "metadata_source": "https://arxiv.org/abs/2507.11059",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "0b6c9727111aadb46fb1a385b18ecc22881da6744077ad8c402b3892e635cc19",
+      "citation_meta": {
+        "citation_title": [
+          "SWE-MERA: A Dynamic Benchmark for Agenticly Evaluating Large Language Models on Software Engineering Tasks"
+        ],
+        "citation_author": [
+          "Adamenko, Pavel",
+          "Ivanov, Mikhail",
+          "Valeev, Aidar",
+          "Levichev, Rodion",
+          "Zadorozhny, Pavel",
+          "Lopatin, Ivan",
+          "Babaev, Dmitry",
+          "Fenogenova, Alena",
+          "Malykh, Valentin"
+        ],
+        "citation_date": [
+          "2025/07/15"
+        ],
+        "citation_online_date": [
+          "2026/07/11"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2507.11059"
+        ],
+        "citation_arxiv_id": [
+          "2507.11059"
+        ],
+        "citation_doi": [
+          "10.18653/v1/2025.emnlp-demos.30"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2507.11059",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2403_17134",
+      "arxiv_id": "2403.17134",
+      "source_records": [
+        {
+          "source_file": "sources/root.json",
+          "id": "repairagent_2024",
+          "title": "RepairAgent: An Autonomous, LLM-Based Agent for Program Repair",
+          "year": 2024,
+          "date": "2024-03-25",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2403.17134",
+          "pdf_url": "https://arxiv.org/pdf/2403.17134v1",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "RepairAgent: An Autonomous, LLM-Based Agent for Program Repair",
+      "url": "https://arxiv.org/abs/2403.17134",
+      "authors": [
+        "Bouzenia, Islem",
+        "Devanbu, Premkumar",
+        "Pradel, Michael"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: repairagent_2024. Referenced explicit arXiv versions: v1. First arXiv submission: 2024-03-25. Metadata revision date: 2024-10-28. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2024-03-25",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2024-10-28",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2403.17134",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "e9b2e9e28f825660025214d5cc621ee38bffd217e8e313750884e950281c02e5",
+      "citation_meta": {
+        "citation_title": [
+          "RepairAgent: An Autonomous, LLM-Based Agent for Program Repair"
+        ],
+        "citation_author": [
+          "Bouzenia, Islem",
+          "Devanbu, Premkumar",
+          "Pradel, Michael"
+        ],
+        "citation_date": [
+          "2024/03/25"
+        ],
+        "citation_online_date": [
+          "2024/10/28"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2403.17134"
+        ],
+        "citation_arxiv_id": [
+          "2403.17134"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2403.17134",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2603_15401",
+      "arxiv_id": "2603.15401",
+      "source_records": [
+        {
+          "source_file": "sources/root.json",
+          "id": "swe_skills_bench_2026",
+          "title": "SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?",
+          "year": 2026,
+          "date": "2026-03-16",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2603.15401",
+          "pdf_url": "https://arxiv.org/pdf/2603.15401v1",
+          "kind": "preprint",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?",
+      "url": "https://arxiv.org/abs/2603.15401",
+      "authors": [
+        "Han, Tingxu",
+        "Zhang, Yi",
+        "Song, Wei",
+        "Fang, Chunrong",
+        "Chen, Zhenyu",
+        "Sun, Youcheng",
+        "Hu, Lijie"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: swe_skills_bench_2026. Referenced explicit arXiv versions: v1. First arXiv submission: 2026-03-16. Metadata revision date: 2026-03-16. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-03-16",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-03-16",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2603.15401",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "d4c571b719b6726d60cdf5d85843f6a2bc2f174765216b82dbb20d558eddf3ad",
+      "citation_meta": {
+        "citation_title": [
+          "SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?"
+        ],
+        "citation_author": [
+          "Han, Tingxu",
+          "Zhang, Yi",
+          "Song, Wei",
+          "Fang, Chunrong",
+          "Chen, Zhenyu",
+          "Sun, Youcheng",
+          "Hu, Lijie"
+        ],
+        "citation_date": [
+          "2026/03/16"
+        ],
+        "citation_online_date": [
+          "2026/03/16"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2603.15401"
+        ],
+        "citation_arxiv_id": [
+          "2603.15401"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2603.15401",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2607_07882",
+      "arxiv_id": "2607.07882",
+      "source_records": [
+        {
+          "source_file": "sources/root.json",
+          "id": "trajspec_2026",
+          "title": "Bug Report Specification Refinement with Trajectory Guidance for Automated Program Repair",
+          "year": 2026,
+          "date": "2026-07-08",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2607.07882",
+          "pdf_url": "https://arxiv.org/pdf/2607.07882v1",
+          "kind": "preprint",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Bug Report Specification Refinement with Trajectory Guidance for Automated Program Repair",
+      "url": "https://arxiv.org/abs/2607.07882",
+      "authors": [
+        "Fahim, S M Farah Al",
+        "Rafi, Md Nakhla",
+        "Ahasanuzzaman, Md",
+        "Ma, Zeyang",
+        "Kim, Dong Jae",
+        "Wang, Shaowei",
+        "Chen, Tse-Hsun (Peter)"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: trajspec_2026. Referenced explicit arXiv versions: v1. First arXiv submission: 2026-07-08. Metadata revision date: 2026-07-08. Metadata page latest version: v1.",
+      "author_status": "verified_pdf_author_block_correction_to_arxiv_metadata",
+      "publication_date": "2026-07-08",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-07-08",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2607.07882",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "369238e53570b9de5a3fee3f210b16662b225a0386a0dcc8678641d466413a6b",
+      "citation_meta": {
+        "citation_title": [
+          "Bug Report Specification Refinement with Trajectory Guidance for Automated Program Repair"
+        ],
+        "citation_author": [
+          "Fahim, S M Farah Al",
+          "Rafi, Md Nakhla",
+          "Ahasanuzzaman, Md",
+          "Ma, Zeyang",
+          "Kim, Dong Jae",
+          "Wang, Shaowei",
+          "Tse-Hsun",
+          "Chen"
+        ],
+        "citation_date": [
+          "2026/07/08"
+        ],
+        "citation_online_date": [
+          "2026/07/08"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2607.07882"
+        ],
+        "citation_arxiv_id": [
+          "2607.07882"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2607.07882",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03",
+      "raw_metadata_authors": [
+        "Fahim, S M Farah Al",
+        "Rafi, Md Nakhla",
+        "Ahasanuzzaman, Md",
+        "Ma, Zeyang",
+        "Kim, Dong Jae",
+        "Wang, Shaowei",
+        "Tse-Hsun",
+        "Chen"
+      ],
+      "metadata_correction": {
+        "field": "authors",
+        "reason": "arXiv citation_author metadata incorrectly splits Tse-Hsun and Chen into two authors; the PDF author block identifies one author.",
+        "primary_evidence": "papers/collected/trajspec_2026.pdf",
+        "page": 1,
+        "correct_author": "Tse-Hsun (Peter) Chen",
+        "verified_at": "2026-10-03"
+      }
+    },
+    {
+      "bibtex_key": "arxiv2609_16302",
+      "arxiv_id": "2609.16302",
+      "source_records": [
+        {
+          "source_file": "sources/root.json",
+          "id": "assurance_envelopes_2026",
+          "title": "Assurance Envelopes for Autonomous Coding Agents: Minimum-Cost Evidence for Software Change",
+          "year": 2026,
+          "date": "2026-09-14",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2609.16302",
+          "pdf_url": "https://arxiv.org/pdf/2609.16302v1",
+          "kind": "preprint",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Assurance Envelopes for Autonomous Coding Agents: Minimum-Cost Evidence for Software Change",
+      "url": "https://arxiv.org/abs/2609.16302",
+      "authors": [
+        "Goswami, Anjan"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: assurance_envelopes_2026. Referenced explicit arXiv versions: v1. First arXiv submission: 2026-09-14. Metadata revision date: 2026-09-14. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "metadata_source": "https://arxiv.org/abs/2609.16302v1",
+      "metadata_verified_at": "2026-10-03",
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2609.16302",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 406: Not Acceptable"
+        },
+        {
+          "url": "https://arxiv.org/abs/2609.16302",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 406: Not Acceptable"
+        },
+        {
+          "url": "https://arxiv.org/abs/2609.16302v1",
+          "status": "success"
+        }
+      ],
+      "metadata_evidence": "Version-pinned arXiv abs HTML meta citation_author, citation_title, citation_date and citation_online_date. Unversioned endpoint returned HTTP 406; pinned v1 metadata succeeded.",
+      "publication_date": "2026-09-14",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-09-14",
+      "latest_version_in_submission_history": "v1",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "6f2764a011278e5987478ecc0d0514237078e482f7cb7c80f537cc96019dd82f",
+      "citation_meta": {
+        "citation_title": [
+          "Assurance Envelopes for Autonomous Coding Agents: Minimum-Cost Evidence for Software Change"
+        ],
+        "citation_author": [
+          "Goswami, Anjan"
+        ],
+        "citation_date": [
+          "2026/09/14"
+        ],
+        "citation_online_date": [
+          "2026/09/14"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2609.16302"
+        ],
+        "citation_arxiv_id": [
+          "2609.16302"
+        ]
+      }
+    },
+    {
+      "bibtex_key": "arxiv2609_04909",
+      "arxiv_id": "2609.04909",
+      "source_records": [
+        {
+          "source_file": "sources/root.json",
+          "id": "apr_hallucination_2026",
+          "title": "Better Understanding, Better Fixes? A Study of Hallucination in LLM-based Automated Program Repair",
+          "year": 2026,
+          "date": "2026-09-04",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2609.04909",
+          "pdf_url": "https://arxiv.org/pdf/2609.04909v1",
+          "kind": "preprint",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Better Understanding, Better Fixes? A Study of Hallucination in LLM-based Automated Program Repair",
+      "url": "https://arxiv.org/abs/2609.04909",
+      "authors": [
+        "Cai, Xuemeng",
+        "Liu, Jiakun",
+        "Yang, Linhan",
+        "Ma, Wei",
+        "Jiang, Lingxiao"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: apr_hallucination_2026. Referenced explicit arXiv versions: v1. First arXiv submission: 2026-09-04. Metadata revision date: 2026-09-28. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-09-04",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-09-28",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2609.04909",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "e46433aa54b96516ea9c6395c21cc7ce9d31496db3ab9d66babcf3527154563e",
+      "citation_meta": {
+        "citation_title": [
+          "Better Understanding, Better Fixes? A Study of Hallucination in LLM-based Automated Program Repair"
+        ],
+        "citation_author": [
+          "Cai, Xuemeng",
+          "Liu, Jiakun",
+          "Yang, Linhan",
+          "Ma, Wei",
+          "Jiang, Lingxiao"
+        ],
+        "citation_date": [
+          "2026/09/04"
+        ],
+        "citation_online_date": [
+          "2026/09/28"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2609.04909"
+        ],
+        "citation_arxiv_id": [
+          "2609.04909"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2609.04909",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2606_07412",
+      "arxiv_id": "2606.07412",
+      "source_records": [
+        {
+          "source_file": "sources/root.json",
+          "id": "socratic_swe_2026",
+          "title": "Socratic-SWE: Self-Evolving Coding Agents via Trace-Derived Agent Skills",
+          "year": 2026,
+          "date": "2026-06-05",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2606.07412",
+          "pdf_url": "https://arxiv.org/pdf/2606.07412v1",
+          "kind": "preprint",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Socratic-SWE: Self-Evolving Coding Agents via Trace-Derived Agent Skills",
+      "url": "https://arxiv.org/abs/2606.07412",
+      "authors": [
+        "Xiao, Chuan",
+        "Jiao, Zhengbo",
+        "Wang, Shaobo",
+        "Wang, Wei",
+        "Zhao, Bing",
+        "Wei, Hu",
+        "Zhang, Linfeng",
+        "Qu, Lin"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: socratic_swe_2026. Referenced explicit arXiv versions: v1. First arXiv submission: 2026-06-05. Metadata revision date: 2026-06-05. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-06-05",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-06-05",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2606.07412",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "ca0102ac02de9efbc1a9f8cabfee26931ce9ac96fb0af825a36d3a7bd7cb9e70",
+      "citation_meta": {
+        "citation_title": [
+          "Socratic-SWE: Self-Evolving Coding Agents via Trace-Derived Agent Skills"
+        ],
+        "citation_author": [
+          "Xiao, Chuan",
+          "Jiao, Zhengbo",
+          "Wang, Shaobo",
+          "Wang, Wei",
+          "Zhao, Bing",
+          "Wei, Hu",
+          "Zhang, Linfeng",
+          "Qu, Lin"
+        ],
+        "citation_date": [
+          "2026/06/05"
+        ],
+        "citation_online_date": [
+          "2026/06/05"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2606.07412"
+        ],
+        "citation_arxiv_id": [
+          "2606.07412"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2606.07412",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "source_challenge_rules_2026",
+      "arxiv_id": null,
+      "source_records": [
+        {
+          "source_file": "sources/root.json",
+          "id": "challenge_rules_2026",
+          "title": "SWE MERA Challenge official competition description",
+          "year": 2026,
+          "date": "2026-10-03",
+          "date_semantics": null,
+          "url": "https://ods.ai/competitions/swe-mera-challenge",
+          "pdf_url": null,
+          "kind": "official competition page",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [],
+      "metadata_status": "verified_source_record_webpage",
+      "title": "SWE MERA Challenge official competition description",
+      "url": "https://ods.ai/competitions/swe-mera-challenge",
+      "authors": [],
+      "entry_type": "misc",
+      "metadata_source": "https://ods.ai/competitions/swe-mera-challenge",
+      "metadata_evidence": "Title and URL from the existing primary-source research record; no author or publication-date metadata fetched for this web resource.",
+      "author_status": "omitted_unverified_for_nonpaper_webpage",
+      "publication_date": null,
+      "notes": [
+        "Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+      ],
+      "bibtex_note": "Source records: challenge_rules_2026. Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+    },
+    {
+      "bibtex_key": "source_challenge_leaderboard_2026",
+      "arxiv_id": null,
+      "source_records": [
+        {
+          "source_file": "sources/root.json",
+          "id": "challenge_leaderboard_2026",
+          "title": "SWE MERA Challenge official leaderboard",
+          "year": 2026,
+          "date": "2026-10-03",
+          "date_semantics": null,
+          "url": "https://ods.ai/competitions/swe-mera-challenge/leaderboard",
+          "pdf_url": null,
+          "kind": "live leaderboard snapshot",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [],
+      "metadata_status": "verified_source_record_webpage",
+      "title": "SWE MERA Challenge official leaderboard",
+      "url": "https://ods.ai/competitions/swe-mera-challenge/leaderboard",
+      "authors": [],
+      "entry_type": "misc",
+      "metadata_source": "https://ods.ai/competitions/swe-mera-challenge/leaderboard",
+      "metadata_evidence": "Title and URL from the existing primary-source research record; no author or publication-date metadata fetched for this web resource.",
+      "author_status": "omitted_unverified_for_nonpaper_webpage",
+      "publication_date": null,
+      "notes": [
+        "Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+      ],
+      "bibtex_note": "Source records: challenge_leaderboard_2026. Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+    },
+    {
+      "bibtex_key": "source_challenge_starter_2026",
+      "arxiv_id": null,
+      "source_records": [
+        {
+          "source_file": "sources/root.json",
+          "id": "challenge_starter_2026",
+          "title": "SWE-MERA-CHALLENGE pinned starter README and public task metadata",
+          "year": 2026,
+          "date": "2026-10-03",
+          "date_semantics": null,
+          "url": "https://github.com/MERA-Evaluation/SWE-MERA-CHALLENGE/tree/a66dec902ecf72d614bd96a3fa0d4ded857ffef7",
+          "pdf_url": null,
+          "kind": "official repository",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [],
+      "metadata_status": "verified_source_record_webpage",
+      "title": "SWE-MERA-CHALLENGE pinned starter README and public task metadata",
+      "url": "https://github.com/MERA-Evaluation/SWE-MERA-CHALLENGE/tree/a66dec902ecf72d614bd96a3fa0d4ded857ffef7",
+      "authors": [],
+      "entry_type": "misc",
+      "metadata_source": "https://github.com/MERA-Evaluation/SWE-MERA-CHALLENGE/tree/a66dec902ecf72d614bd96a3fa0d4ded857ffef7",
+      "metadata_evidence": "Title and URL from the existing primary-source research record; no author or publication-date metadata fetched for this web resource.",
+      "author_status": "omitted_unverified_for_nonpaper_webpage",
+      "publication_date": null,
+      "notes": [
+        "Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+      ],
+      "bibtex_note": "Source records: challenge_starter_2026. Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+    },
+    {
+      "bibtex_key": "source_icse_2027_cfp",
+      "arxiv_id": null,
+      "source_records": [
+        {
+          "source_file": "sources/root.json",
+          "id": "icse_2027_cfp",
+          "title": "ICSE 2027 Research Track Call for Papers",
+          "year": 2026,
+          "date": "2026-10-03",
+          "date_semantics": null,
+          "url": "https://conf.researchr.org/track/icse-2027/icse-2027-research-track",
+          "pdf_url": null,
+          "kind": "official conference CFP",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [],
+      "metadata_status": "verified_source_record_webpage",
+      "title": "ICSE 2027 Research Track Call for Papers",
+      "url": "https://conf.researchr.org/track/icse-2027/icse-2027-research-track",
+      "authors": [],
+      "entry_type": "misc",
+      "metadata_source": "https://conf.researchr.org/track/icse-2027/icse-2027-research-track",
+      "metadata_evidence": "Title and URL from the existing primary-source research record; no author or publication-date metadata fetched for this web resource.",
+      "author_status": "omitted_unverified_for_nonpaper_webpage",
+      "publication_date": null,
+      "notes": [
+        "Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+      ],
+      "bibtex_note": "Source records: icse_2027_cfp. Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+    },
+    {
+      "bibtex_key": "source_classic_genprog",
+      "arxiv_id": null,
+      "source_records": [
+        {
+          "source_file": "sources/classical.json",
+          "id": "classic_genprog",
+          "title": "GenProg: A Generic Method for Automatic Software Repair",
+          "year": 2012,
+          "date": null,
+          "date_semantics": null,
+          "url": "https://clairelegoues.com/assets/papers/genprog12tse.pdf",
+          "pdf_url": "https://clairelegoues.com/assets/papers/genprog12tse.pdf",
+          "kind": "journal paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [],
+      "metadata_status": "verified_primary_pdf",
+      "title": "GenProg: A Generic Method for Automatic Software Repair",
+      "url": "https://clairelegoues.com/assets/papers/genprog12tse.pdf",
+      "authors": [
+        "Le Goues, Claire",
+        "Nguyen, ThanhVu",
+        "Forrest, Stephanie",
+        "Weimer, Westley"
+      ],
+      "entry_type": "article",
+      "metadata_source": "https://clairelegoues.com/assets/papers/genprog12tse.pdf",
+      "metadata_evidence": "PDF first-page author block and journal footer, publication history and DOI; last-page footer verifies page range.",
+      "author_status": "verified_primary_pdf",
+      "publication_date": "2012",
+      "notes": [
+        "Journal issue is January/February 2012; PDF also states online publication 30 September 2011."
+      ],
+      "journal": "IEEE Transactions on Software Engineering",
+      "volume": "38",
+      "number": "1",
+      "pages": "54--72",
+      "doi": "10.1109/TSE.2011.104",
+      "local_metadata_source": "papers/collected/classic_genprog.pdf",
+      "metadata_pdf_sha256": "7f3f698ee3aefc70e54ba10aff71fb575022c18e69a3196b4d960df2f58f35fa",
+      "bibtex_note": "Source records: classic_genprog. Journal issue is January/February 2012; PDF also states online publication 30 September 2011."
+    },
+    {
+      "bibtex_key": "source_classic_prophet",
+      "arxiv_id": null,
+      "source_records": [
+        {
+          "source_file": "sources/classical.json",
+          "id": "classic_prophet",
+          "title": "Automatic Patch Generation by Learning Correct Code",
+          "year": 2016,
+          "date": null,
+          "date_semantics": null,
+          "url": "https://people.csail.mit.edu/fanl/papers/prophet-popl16.pdf",
+          "pdf_url": "https://people.csail.mit.edu/fanl/papers/prophet-popl16.pdf",
+          "kind": "conference paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [],
+      "metadata_status": "verified_primary_pdf",
+      "title": "Automatic Patch Generation by Learning Correct Code",
+      "url": "https://people.csail.mit.edu/fanl/papers/prophet-popl16.pdf",
+      "authors": [
+        "Long, Fan",
+        "Rinard, Martin"
+      ],
+      "entry_type": "inproceedings",
+      "metadata_source": "https://people.csail.mit.edu/fanl/papers/prophet-popl16.pdf",
+      "metadata_evidence": "PDF first-page author block and conference/year/DOI footer; final-page footer verifies page range.",
+      "author_status": "verified_primary_pdf",
+      "publication_date": "2016",
+      "notes": [
+        "Conference acronym retained exactly as verified in the first-page footer; full proceedings title not inferred."
+      ],
+      "booktitle": "POPL '16",
+      "pages": "298--312",
+      "doi": "10.1145/2837614.2837617",
+      "local_metadata_source": "papers/collected/classic_prophet.pdf",
+      "metadata_pdf_sha256": "46443081f5a3c4f1f1a2f2001b32ffc006247f9ac98538994a82ddc8d16b6d94",
+      "bibtex_note": "Source records: classic_prophet. Conference acronym retained exactly as verified in the first-page footer; full proceedings title not inferred."
+    },
+    {
+      "bibtex_key": "source_classic_angelix",
+      "arxiv_id": null,
+      "source_records": [
+        {
+          "source_file": "sources/classical.json",
+          "id": "classic_angelix",
+          "title": "Angelix: Scalable Multiline Program Patch Synthesis via Symbolic Analysis",
+          "year": 2016,
+          "date": null,
+          "date_semantics": null,
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10088929/",
+          "pdf_url": "https://www.jooyongyi.com/papers/ICSE16.pdf",
+          "kind": "conference paper and official tool documentation",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [],
+      "metadata_status": "verified_primary_pdf",
+      "title": "Angelix: Scalable Multiline Program Patch Synthesis via Symbolic Analysis",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10088929/",
+      "authors": [
+        "Mechtaev, Sergey",
+        "Yi, Jooyong",
+        "Roychoudhury, Abhik"
+      ],
+      "entry_type": "inproceedings",
+      "metadata_source": "https://www.jooyongyi.com/papers/ICSE16.pdf",
+      "metadata_evidence": "PDF author/title metadata and first-page author block; PDF subject and footer verify conference/year; first-page DOI and final-page footer verify DOI/page range.",
+      "author_status": "verified_primary_pdf",
+      "publication_date": "2016",
+      "notes": [],
+      "booktitle": "2016 IEEE/ACM 38th IEEE International Conference on Software Engineering",
+      "pages": "691--701",
+      "doi": "10.1145/2884781.2884807",
+      "local_metadata_source": "papers/collected/classic_angelix.pdf",
+      "metadata_pdf_sha256": "871acbdcecc0258587708e20227c8a0afaee4c0d2e2cee21b2154b5dd21853bc",
+      "bibtex_note": "Source records: classic_angelix."
+    },
+    {
+      "bibtex_key": "arxiv1811_04211",
+      "arxiv_id": "1811.04211",
+      "source_records": [
+        {
+          "source_file": "sources/classical.json",
+          "id": "classic_nopol",
+          "title": "Nopol: Automatic Repair of Conditional Statement Bugs in Java Programs",
+          "year": 2017,
+          "date": null,
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/1811.04211",
+          "pdf_url": "https://arxiv.org/pdf/1811.04211",
+          "kind": "journal paper and official tool documentation",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Nopol: Automatic Repair of Conditional Statement Bugs in Java Programs",
+      "url": "https://arxiv.org/abs/1811.04211",
+      "authors": [
+        "Xuan, Jifeng",
+        "Martinez, Matias",
+        "Demarco, Favio",
+        "Clément, Maxime",
+        "Lamelas, Sebastian",
+        "Durieux, Thomas",
+        "Berre, Daniel Le",
+        "Monperrus, Martin"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: classic_nopol. Referenced explicit arXiv versions: none; source URLs were unversioned. First arXiv submission: 2018-11-10. Metadata revision date: 2018-11-10. Metadata page latest version: v1. Source-record publication year(s) 2017 differ from arXiv first-submission year; publication and repository deposit dates are distinct.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2018-11-10",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2018-11-10",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/1811.04211",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "bcea1a78df79301d6ef237d78d621a3603634f63f19c01bbb11558d9bea80cb8",
+      "citation_meta": {
+        "citation_title": [
+          "Nopol: Automatic Repair of Conditional Statement Bugs in Java Programs"
+        ],
+        "citation_author": [
+          "Xuan, Jifeng",
+          "Martinez, Matias",
+          "Demarco, Favio",
+          "Clément, Maxime",
+          "Lamelas, Sebastian",
+          "Durieux, Thomas",
+          "Berre, Daniel Le",
+          "Monperrus, Martin"
+        ],
+        "citation_date": [
+          "2018/11/10"
+        ],
+        "citation_online_date": [
+          "2018/11/10"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/1811.04211"
+        ],
+        "citation_arxiv_id": [
+          "1811.04211"
+        ],
+        "citation_doi": [
+          "10.1109/TSE.2016.2560811"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/1811.04211",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2405_15793",
+      "arxiv_id": "2405.15793",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-swe-agent",
+          "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+          "year": 2024,
+          "date": "2024-05-06",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2405.15793",
+          "pdf_url": "https://arxiv.org/pdf/2405.15793v3",
+          "kind": "paper",
+          "version_read": "v3"
+        }
+      ],
+      "referenced_versions": [
+        "v3"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+      "url": "https://arxiv.org/abs/2405.15793",
+      "authors": [
+        "Yang, John",
+        "Jimenez, Carlos E.",
+        "Wettig, Alexander",
+        "Lieret, Kilian",
+        "Yao, Shunyu",
+        "Narasimhan, Karthik",
+        "Press, Ofir"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-swe-agent. Referenced explicit arXiv versions: v3. First arXiv submission: 2024-05-06. Metadata revision date: 2024-11-11. Metadata page latest version: v3.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2024-05-06",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2024-11-11",
+      "latest_version_in_submission_history": "v3",
+      "metadata_source": "https://arxiv.org/abs/2405.15793",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "1589f706b0380d637196a65970b23cb89037465fe6d883af1007e34a41d8bdbf",
+      "citation_meta": {
+        "citation_title": [
+          "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering"
+        ],
+        "citation_author": [
+          "Yang, John",
+          "Jimenez, Carlos E.",
+          "Wettig, Alexander",
+          "Lieret, Kilian",
+          "Yao, Shunyu",
+          "Narasimhan, Karthik",
+          "Press, Ofir"
+        ],
+        "citation_date": [
+          "2024/05/06"
+        ],
+        "citation_online_date": [
+          "2024/11/11"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2405.15793"
+        ],
+        "citation_arxiv_id": [
+          "2405.15793"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2405.15793",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "source_arch_mini_swe_agent",
+      "arxiv_id": null,
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-mini-swe-agent",
+          "title": "mini-SWE-agent repository and architecture documentation",
+          "year": null,
+          "date": null,
+          "date_semantics": "unknown; continuously updated software/documentation",
+          "url": "https://github.com/SWE-agent/mini-swe-agent",
+          "pdf_url": null,
+          "kind": "software_documentation",
+          "version_read": "current documentation on retrieval date"
+        }
+      ],
+      "referenced_versions": [],
+      "metadata_status": "verified_source_record_webpage",
+      "title": "mini-SWE-agent repository and architecture documentation",
+      "url": "https://github.com/SWE-agent/mini-swe-agent",
+      "authors": [],
+      "entry_type": "misc",
+      "metadata_source": "https://github.com/SWE-agent/mini-swe-agent",
+      "metadata_evidence": "Title and URL from the existing primary-source research record; no author or publication-date metadata fetched for this web resource.",
+      "author_status": "omitted_unverified_for_nonpaper_webpage",
+      "publication_date": null,
+      "notes": [
+        "Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+      ],
+      "bibtex_note": "Source records: arch-mini-swe-agent. Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+    },
+    {
+      "bibtex_key": "arxiv2407_01489",
+      "arxiv_id": "2407.01489",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-agentless",
+          "title": "Agentless: Demystifying LLM-based Software Engineering Agents",
+          "year": 2024,
+          "date": "2024-07-01",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2407.01489",
+          "pdf_url": "https://arxiv.org/pdf/2407.01489v2",
+          "kind": "paper",
+          "version_read": "v2"
+        },
+        {
+          "source_file": "sources/verification.json",
+          "id": "V01",
+          "title": "Agentless: Demystifying LLM-based Software Engineering Agents",
+          "year": 2024,
+          "date": "2024-10-29",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2407.01489v2",
+          "pdf_url": "https://arxiv.org/pdf/2407.01489v2",
+          "kind": "research paper, arXiv v2",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v2"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Agentless: Demystifying LLM-based Software Engineering Agents",
+      "url": "https://arxiv.org/abs/2407.01489",
+      "authors": [
+        "Xia, Chunqiu Steven",
+        "Deng, Yinlin",
+        "Dunn, Soren",
+        "Zhang, Lingming"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-agentless, V01. Referenced explicit arXiv versions: v2. First arXiv submission: 2024-07-01. Metadata revision date: 2024-10-29. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2024-07-01",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2024-10-29",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2407.01489",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "f48c210286c9176c9b9d0abfcc2d12fa1107a0118c94231847ee27f18793f1e5",
+      "citation_meta": {
+        "citation_title": [
+          "Agentless: Demystifying LLM-based Software Engineering Agents"
+        ],
+        "citation_author": [
+          "Xia, Chunqiu Steven",
+          "Deng, Yinlin",
+          "Dunn, Soren",
+          "Zhang, Lingming"
+        ],
+        "citation_date": [
+          "2024/07/01"
+        ],
+        "citation_online_date": [
+          "2024/10/29"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2407.01489"
+        ],
+        "citation_arxiv_id": [
+          "2407.01489"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2407.01489",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2407_16741",
+      "arxiv_id": "2407.16741",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-openhands",
+          "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+          "year": 2024,
+          "date": "2024-07-23",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2407.16741",
+          "pdf_url": "https://arxiv.org/pdf/2407.16741v2",
+          "kind": "paper",
+          "version_read": "v2"
+        }
+      ],
+      "referenced_versions": [
+        "v2"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+      "url": "https://arxiv.org/abs/2407.16741",
+      "authors": [
+        "Wang, Xingyao",
+        "Li, Boxuan",
+        "Song, Yufan",
+        "Xu, Frank F.",
+        "Tang, Xiangru",
+        "Zhuge, Mingchen",
+        "Pan, Jiayi",
+        "Song, Yueqi",
+        "Li, Bowen",
+        "Singh, Jaskirat",
+        "Tran, Hoang H.",
+        "Li, Fuqiang",
+        "Ma, Ren",
+        "Zheng, Mingzhang",
+        "Qian, Bill",
+        "Shao, Yanjun",
+        "Muennighoff, Niklas",
+        "Zhang, Yizhe",
+        "Hui, Binyuan",
+        "Lin, Junyang",
+        "Brennan, Robert",
+        "Peng, Hao",
+        "Ji, Heng",
+        "Neubig, Graham"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-openhands. Referenced explicit arXiv versions: v2. First arXiv submission: 2024-07-23. Metadata revision date: 2025-04-18. Metadata page latest version: v3.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2024-07-23",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-04-18",
+      "latest_version_in_submission_history": "v3",
+      "metadata_source": "https://arxiv.org/abs/2407.16741",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "2b9f10c47d1964713d513d8652d75cc988bbd3d7415f89abd8446bfab6e4e3c5",
+      "citation_meta": {
+        "citation_title": [
+          "OpenHands: An Open Platform for AI Software Developers as Generalist Agents"
+        ],
+        "citation_author": [
+          "Wang, Xingyao",
+          "Li, Boxuan",
+          "Song, Yufan",
+          "Xu, Frank F.",
+          "Tang, Xiangru",
+          "Zhuge, Mingchen",
+          "Pan, Jiayi",
+          "Song, Yueqi",
+          "Li, Bowen",
+          "Singh, Jaskirat",
+          "Tran, Hoang H.",
+          "Li, Fuqiang",
+          "Ma, Ren",
+          "Zheng, Mingzhang",
+          "Qian, Bill",
+          "Shao, Yanjun",
+          "Muennighoff, Niklas",
+          "Zhang, Yizhe",
+          "Hui, Binyuan",
+          "Lin, Junyang",
+          "Brennan, Robert",
+          "Peng, Hao",
+          "Ji, Heng",
+          "Neubig, Graham"
+        ],
+        "citation_date": [
+          "2024/07/23"
+        ],
+        "citation_online_date": [
+          "2025/04/18"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2407.16741"
+        ],
+        "citation_arxiv_id": [
+          "2407.16741"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2407.16741",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2402_01030",
+      "arxiv_id": "2402.01030",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-codeact",
+          "title": "Executable Code Actions Elicit Better LLM Agents",
+          "year": 2024,
+          "date": "2024-02-01",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2402.01030",
+          "pdf_url": "https://arxiv.org/pdf/2402.01030v4",
+          "kind": "paper",
+          "version_read": "v4"
+        }
+      ],
+      "referenced_versions": [
+        "v4"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Executable Code Actions Elicit Better LLM Agents",
+      "url": "https://arxiv.org/abs/2402.01030",
+      "authors": [
+        "Wang, Xingyao",
+        "Chen, Yangyi",
+        "Yuan, Lifan",
+        "Zhang, Yizhe",
+        "Li, Yunzhu",
+        "Peng, Hao",
+        "Ji, Heng"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-codeact. Referenced explicit arXiv versions: v4. First arXiv submission: 2024-02-01. Metadata revision date: 2024-06-07. Metadata page latest version: v4.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2024-02-01",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2024-06-07",
+      "latest_version_in_submission_history": "v4",
+      "metadata_source": "https://arxiv.org/abs/2402.01030",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "df5adc71735224d726e3d41bff1f3815a9eb7939ff9e889b0f6ca3d4ffa7923a",
+      "citation_meta": {
+        "citation_title": [
+          "Executable Code Actions Elicit Better LLM Agents"
+        ],
+        "citation_author": [
+          "Wang, Xingyao",
+          "Chen, Yangyi",
+          "Yuan, Lifan",
+          "Zhang, Yizhe",
+          "Li, Yunzhu",
+          "Peng, Hao",
+          "Ji, Heng"
+        ],
+        "citation_date": [
+          "2024/02/01"
+        ],
+        "citation_online_date": [
+          "2024/06/07"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2402.01030"
+        ],
+        "citation_arxiv_id": [
+          "2402.01030"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2402.01030",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "source_arch_aider",
+      "arxiv_id": null,
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-aider",
+          "title": "Aider repository-map and supported-language documentation",
+          "year": null,
+          "date": null,
+          "date_semantics": "unknown; continuously updated software/documentation",
+          "url": "https://aider.chat/docs/repomap.html",
+          "pdf_url": null,
+          "kind": "software_documentation",
+          "version_read": "current documentation on retrieval date"
+        }
+      ],
+      "referenced_versions": [],
+      "metadata_status": "verified_source_record_webpage",
+      "title": "Aider repository-map and supported-language documentation",
+      "url": "https://aider.chat/docs/repomap.html",
+      "authors": [],
+      "entry_type": "misc",
+      "metadata_source": "https://aider.chat/docs/repomap.html",
+      "metadata_evidence": "Title and URL from the existing primary-source research record; no author or publication-date metadata fetched for this web resource.",
+      "author_status": "omitted_unverified_for_nonpaper_webpage",
+      "publication_date": null,
+      "notes": [
+        "Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+      ],
+      "bibtex_note": "Source records: arch-aider. Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+    },
+    {
+      "bibtex_key": "arxiv2404_05427",
+      "arxiv_id": "2404.05427",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-autocoderover",
+          "title": "AutoCodeRover: Autonomous Program Improvement",
+          "year": 2024,
+          "date": "2024-04-08",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2404.05427",
+          "pdf_url": "https://arxiv.org/pdf/2404.05427v3",
+          "kind": "paper",
+          "version_read": "v3"
+        }
+      ],
+      "referenced_versions": [
+        "v3"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "AutoCodeRover: Autonomous Program Improvement",
+      "url": "https://arxiv.org/abs/2404.05427",
+      "authors": [
+        "Zhang, Yuntong",
+        "Ruan, Haifeng",
+        "Fan, Zhiyu",
+        "Roychoudhury, Abhik"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-autocoderover. Referenced explicit arXiv versions: v3. First arXiv submission: 2024-04-08. Metadata revision date: 2024-07-25. Metadata page latest version: v3.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2024-04-08",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2024-07-25",
+      "latest_version_in_submission_history": "v3",
+      "metadata_source": "https://arxiv.org/abs/2404.05427",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "2c522df86a0836cb48bc4212feb548b55cb961a7feed27b71fd5cc6b7c26d712",
+      "citation_meta": {
+        "citation_title": [
+          "AutoCodeRover: Autonomous Program Improvement"
+        ],
+        "citation_author": [
+          "Zhang, Yuntong",
+          "Ruan, Haifeng",
+          "Fan, Zhiyu",
+          "Roychoudhury, Abhik"
+        ],
+        "citation_date": [
+          "2024/04/08"
+        ],
+        "citation_online_date": [
+          "2024/07/25"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2404.05427"
+        ],
+        "citation_arxiv_id": [
+          "2404.05427"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2404.05427",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2406_01304",
+      "arxiv_id": "2406.01304",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-coder",
+          "title": "CodeR: Issue Resolving with Multi-Agent and Task Graphs",
+          "year": 2024,
+          "date": "2024-06-03",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2406.01304",
+          "pdf_url": "https://arxiv.org/pdf/2406.01304v1",
+          "kind": "paper",
+          "version_read": "v1"
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "CodeR: Issue Resolving with Multi-Agent and Task Graphs",
+      "url": "https://arxiv.org/abs/2406.01304",
+      "authors": [
+        "Chen, Dong",
+        "Lin, Shaoxin",
+        "Zeng, Muhan",
+        "Zan, Daoguang",
+        "Wang, Jian-Gang",
+        "Cheshkov, Anton",
+        "Sun, Jun",
+        "Yu, Hao",
+        "Dong, Guoliang",
+        "Aliev, Artem",
+        "Wang, Jie",
+        "Cheng, Xiao",
+        "Liang, Guangtai",
+        "Ma, Yuchi",
+        "Bian, Pan",
+        "Xie, Tao",
+        "Wang, Qianxiang"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-coder. Referenced explicit arXiv versions: v1. First arXiv submission: 2024-06-03. Metadata revision date: 2024-06-11. Metadata page latest version: v3.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2024-06-03",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2024-06-11",
+      "latest_version_in_submission_history": "v3",
+      "metadata_source": "https://arxiv.org/abs/2406.01304",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "b8d058ffa171c1ff2624a4f89051c7b40ca8e0636e3bef7cf572871b1abc0dfc",
+      "citation_meta": {
+        "citation_title": [
+          "CodeR: Issue Resolving with Multi-Agent and Task Graphs"
+        ],
+        "citation_author": [
+          "Chen, Dong",
+          "Lin, Shaoxin",
+          "Zeng, Muhan",
+          "Zan, Daoguang",
+          "Wang, Jian-Gang",
+          "Cheshkov, Anton",
+          "Sun, Jun",
+          "Yu, Hao",
+          "Dong, Guoliang",
+          "Aliev, Artem",
+          "Wang, Jie",
+          "Cheng, Xiao",
+          "Liang, Guangtai",
+          "Ma, Yuchi",
+          "Bian, Pan",
+          "Xie, Tao",
+          "Wang, Qianxiang"
+        ],
+        "citation_date": [
+          "2024/06/03"
+        ],
+        "citation_online_date": [
+          "2024/06/11"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2406.01304"
+        ],
+        "citation_arxiv_id": [
+          "2406.01304"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2406.01304",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2403_17927",
+      "arxiv_id": "2403.17927",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-magis",
+          "title": "MAGIS: LLM-Based Multi-Agent Framework for GitHub Issue Resolution",
+          "year": 2024,
+          "date": "2024-03-26",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2403.17927",
+          "pdf_url": "https://arxiv.org/pdf/2403.17927v2",
+          "kind": "paper",
+          "version_read": "v2"
+        }
+      ],
+      "referenced_versions": [
+        "v2"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "MAGIS: LLM-Based Multi-Agent Framework for GitHub Issue Resolution",
+      "url": "https://arxiv.org/abs/2403.17927",
+      "authors": [
+        "Tao, Wei",
+        "Zhou, Yucheng",
+        "Wang, Yanlin",
+        "Zhang, Wenqiang",
+        "Zhang, Hongyu",
+        "Cheng, Yu"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-magis. Referenced explicit arXiv versions: v2. First arXiv submission: 2024-03-26. Metadata revision date: 2024-06-27. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2024-03-26",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2024-06-27",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2403.17927",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "6f7f8412213ab40d81ce83090d9bab421389086d533782f8ec19f38bc5cf29cf",
+      "citation_meta": {
+        "citation_title": [
+          "MAGIS: LLM-Based Multi-Agent Framework for GitHub Issue Resolution"
+        ],
+        "citation_author": [
+          "Tao, Wei",
+          "Zhou, Yucheng",
+          "Wang, Yanlin",
+          "Zhang, Wenqiang",
+          "Zhang, Hongyu",
+          "Cheng, Yu"
+        ],
+        "citation_date": [
+          "2024/03/26"
+        ],
+        "citation_online_date": [
+          "2024/06/27"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2403.17927"
+        ],
+        "citation_arxiv_id": [
+          "2403.17927"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2403.17927",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2410_14684",
+      "arxiv_id": "2410.14684",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-repograph",
+          "title": "RepoGraph: Enhancing AI Software Engineering with Repository-level Code Graph",
+          "year": 2024,
+          "date": "2024-10-03",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2410.14684",
+          "pdf_url": "https://arxiv.org/pdf/2410.14684v2",
+          "kind": "paper",
+          "version_read": "v2"
+        }
+      ],
+      "referenced_versions": [
+        "v2"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "RepoGraph: Enhancing AI Software Engineering with Repository-level Code Graph",
+      "url": "https://arxiv.org/abs/2410.14684",
+      "authors": [
+        "Ouyang, Siru",
+        "Yu, Wenhao",
+        "Ma, Kaixin",
+        "Xiao, Zilin",
+        "Zhang, Zhihan",
+        "Jia, Mengzhao",
+        "Han, Jiawei",
+        "Zhang, Hongming",
+        "Yu, Dong"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-repograph. Referenced explicit arXiv versions: v2. First arXiv submission: 2024-10-03. Metadata revision date: 2025-03-18. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2024-10-03",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-03-18",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2410.14684",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "b11436bb2f1b008935a0c1035ed1bb66a35fdfccaa7d84672809a33e0f077eda",
+      "citation_meta": {
+        "citation_title": [
+          "RepoGraph: Enhancing AI Software Engineering with Repository-level Code Graph"
+        ],
+        "citation_author": [
+          "Ouyang, Siru",
+          "Yu, Wenhao",
+          "Ma, Kaixin",
+          "Xiao, Zilin",
+          "Zhang, Zhihan",
+          "Jia, Mengzhao",
+          "Han, Jiawei",
+          "Zhang, Hongming",
+          "Yu, Dong"
+        ],
+        "citation_date": [
+          "2024/10/03"
+        ],
+        "citation_online_date": [
+          "2025/03/18"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2410.14684"
+        ],
+        "citation_arxiv_id": [
+          "2410.14684"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2410.14684",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2503_09089",
+      "arxiv_id": "2503.09089",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-locagent",
+          "title": "LocAgent: Graph-Guided LLM Agents for Code Localization",
+          "year": 2025,
+          "date": "2025-03-12",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2503.09089",
+          "pdf_url": "https://arxiv.org/pdf/2503.09089v2",
+          "kind": "paper",
+          "version_read": "v2"
+        }
+      ],
+      "referenced_versions": [
+        "v2"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "LocAgent: Graph-Guided LLM Agents for Code Localization",
+      "url": "https://arxiv.org/abs/2503.09089",
+      "authors": [
+        "Chen, Zhaoling",
+        "Tang, Xiangru",
+        "Deng, Gangda",
+        "Wu, Fang",
+        "Wu, Jialong",
+        "Jiang, Zhiwei",
+        "Prasanna, Viktor",
+        "Cohan, Arman",
+        "Wang, Xingyao"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-locagent. Referenced explicit arXiv versions: v2. First arXiv submission: 2025-03-12. Metadata revision date: 2025-04-29. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-03-12",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-04-29",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2503.09089",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "65fe3bcf12c4a954b45c2011231fe7516550973f6a2e508d15f32bd929305f7a",
+      "citation_meta": {
+        "citation_title": [
+          "LocAgent: Graph-Guided LLM Agents for Code Localization"
+        ],
+        "citation_author": [
+          "Chen, Zhaoling",
+          "Tang, Xiangru",
+          "Deng, Gangda",
+          "Wu, Fang",
+          "Wu, Jialong",
+          "Jiang, Zhiwei",
+          "Prasanna, Viktor",
+          "Cohan, Arman",
+          "Wang, Xingyao"
+        ],
+        "citation_date": [
+          "2025/03/12"
+        ],
+        "citation_online_date": [
+          "2025/04/29"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2503.09089"
+        ],
+        "citation_arxiv_id": [
+          "2503.09089"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2503.09089",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2502_00350",
+      "arxiv_id": "2502.00350",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-orcaloca",
+          "title": "OrcaLoca: An LLM Agent Framework for Software Issue Localization",
+          "year": 2025,
+          "date": "2025-02-01",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2502.00350",
+          "pdf_url": "https://arxiv.org/pdf/2502.00350v1",
+          "kind": "paper",
+          "version_read": "v1"
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "OrcaLoca: An LLM Agent Framework for Software Issue Localization",
+      "url": "https://arxiv.org/abs/2502.00350",
+      "authors": [
+        "Yu, Zhongming",
+        "Zhang, Hejia",
+        "Zhao, Yujie",
+        "Huang, Hanxian",
+        "Yao, Matrix",
+        "Ding, Ke",
+        "Zhao, Jishen"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-orcaloca. Referenced explicit arXiv versions: v1. First arXiv submission: 2025-02-01. Metadata revision date: 2025-10-10. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-02-01",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-10-10",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2502.00350",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "71ad22d5b34b1a518f8bf254a8255c79fef8abe21bcbe1bf67a048d60f84944e",
+      "citation_meta": {
+        "citation_title": [
+          "OrcaLoca: An LLM Agent Framework for Software Issue Localization"
+        ],
+        "citation_author": [
+          "Yu, Zhongming",
+          "Zhang, Hejia",
+          "Zhao, Yujie",
+          "Huang, Hanxian",
+          "Yao, Matrix",
+          "Ding, Ke",
+          "Zhao, Jishen"
+        ],
+        "citation_date": [
+          "2025/02/01"
+        ],
+        "citation_online_date": [
+          "2025/10/10"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2502.00350"
+        ],
+        "citation_arxiv_id": [
+          "2502.00350"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2502.00350",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2503_22424",
+      "arxiv_id": "2503.22424",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-cosil",
+          "title": "CoSIL: Software Issue Localization via LLM-Driven Code Repository Graph Searching",
+          "year": 2025,
+          "date": "2025-03-28",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2503.22424",
+          "pdf_url": "https://arxiv.org/pdf/2503.22424v1",
+          "kind": "paper",
+          "version_read": "v1"
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Issue Localization via LLM-Driven Iterative Code Graph Searching",
+      "url": "https://arxiv.org/abs/2503.22424",
+      "authors": [
+        "Jiang, Zhonghao",
+        "Ren, Xiaoxue",
+        "Yan, Meng",
+        "Jiang, Wei",
+        "Li, Yong",
+        "Liu, Zhongxin"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-cosil. Referenced explicit arXiv versions: v1. First arXiv submission: 2025-03-28. Metadata revision date: 2025-10-10. Metadata page latest version: v3.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-03-28",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-10-10",
+      "latest_version_in_submission_history": "v3",
+      "metadata_source": "https://arxiv.org/abs/2503.22424",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "3d5b09f9d5334bf45a4ecbf9bb0c52b4ea2c9da35d0ee9bdfb5210952f215703",
+      "citation_meta": {
+        "citation_title": [
+          "Issue Localization via LLM-Driven Iterative Code Graph Searching"
+        ],
+        "citation_author": [
+          "Jiang, Zhonghao",
+          "Ren, Xiaoxue",
+          "Yan, Meng",
+          "Jiang, Wei",
+          "Li, Yong",
+          "Liu, Zhongxin"
+        ],
+        "citation_date": [
+          "2025/03/28"
+        ],
+        "citation_online_date": [
+          "2025/10/10"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2503.22424"
+        ],
+        "citation_arxiv_id": [
+          "2503.22424"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2503.22424",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2509_21427",
+      "arxiv_id": "2509.21427",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-repolens",
+          "title": "Extracting Conceptual Knowledge to Locate Software Issues",
+          "year": 2025,
+          "date": "2025-09-25",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2509.21427",
+          "pdf_url": "https://arxiv.org/pdf/2509.21427v1",
+          "kind": "paper",
+          "version_read": "v1"
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Extracting Conceptual Knowledge to Locate Software Issues",
+      "url": "https://arxiv.org/abs/2509.21427",
+      "authors": [
+        "Wang, Ying",
+        "Mao, Wenjun",
+        "Wang, Chong",
+        "Zhou, Zhenhao",
+        "Zhou, Yicheng",
+        "Zhao, Wenyun",
+        "Lou, Yiling",
+        "Peng, Xin"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-repolens. Referenced explicit arXiv versions: v1. First arXiv submission: 2025-09-25. Metadata revision date: 2025-10-04. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-09-25",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-10-04",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2509.21427",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "15d7aa6318f7375c2255a1c0655b445089510bf3f76f676dcce508dbdb1648a0",
+      "citation_meta": {
+        "citation_title": [
+          "Extracting Conceptual Knowledge to Locate Software Issues"
+        ],
+        "citation_author": [
+          "Wang, Ying",
+          "Mao, Wenjun",
+          "Wang, Chong",
+          "Zhou, Zhenhao",
+          "Zhou, Yicheng",
+          "Zhao, Wenyun",
+          "Lou, Yiling",
+          "Peng, Xin"
+        ],
+        "citation_date": [
+          "2025/09/25"
+        ],
+        "citation_online_date": [
+          "2025/10/04"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2509.21427"
+        ],
+        "citation_arxiv_id": [
+          "2509.21427"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2509.21427",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2603_17829",
+      "arxiv_id": "2603.17829",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-codescout",
+          "title": "CodeScout: An Effective Recipe for Reinforcement Learning of Code Search Agents",
+          "year": 2026,
+          "date": "2026-03-18",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2603.17829",
+          "pdf_url": "https://arxiv.org/pdf/2603.17829v1",
+          "kind": "paper",
+          "version_read": "v1"
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "CodeScout: An Effective Recipe for Reinforcement Learning of Code Search Agents",
+      "url": "https://arxiv.org/abs/2603.17829",
+      "authors": [
+        "Sutawika, Lintang",
+        "Soni, Aditya Bharat",
+        "R, Bharath Sriraam R",
+        "Gandhi, Apurva",
+        "Yassine, Taha",
+        "Vijayvargiya, Sanidhya",
+        "Li, Yuchen",
+        "Zhou, Xuhui",
+        "Zhang, Yilin",
+        "Maben, Leander Melroy",
+        "Neubig, Graham"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-codescout. Referenced explicit arXiv versions: v1. First arXiv submission: 2026-03-18. Metadata revision date: 2026-03-18. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-03-18",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-03-18",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2603.17829",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "50e09aaab0c4be2f180060142ecd952a9cc66b2eeee3f384d2c74f77fa790874",
+      "citation_meta": {
+        "citation_title": [
+          "CodeScout: An Effective Recipe for Reinforcement Learning of Code Search Agents"
+        ],
+        "citation_author": [
+          "Sutawika, Lintang",
+          "Soni, Aditya Bharat",
+          "R, Bharath Sriraam R",
+          "Gandhi, Apurva",
+          "Yassine, Taha",
+          "Vijayvargiya, Sanidhya",
+          "Li, Yuchen",
+          "Zhou, Xuhui",
+          "Zhang, Yilin",
+          "Maben, Leander Melroy",
+          "Neubig, Graham"
+        ],
+        "citation_date": [
+          "2026/03/18"
+        ],
+        "citation_online_date": [
+          "2026/03/18"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2603.17829"
+        ],
+        "citation_arxiv_id": [
+          "2603.17829"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2603.17829",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2601_16746",
+      "arxiv_id": "2601.16746",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-swe-pruner",
+          "title": "SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents",
+          "year": 2026,
+          "date": "2026-01-23",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2601.16746",
+          "pdf_url": "https://arxiv.org/pdf/2601.16746v4",
+          "kind": "paper",
+          "version_read": "v4"
+        }
+      ],
+      "referenced_versions": [
+        "v4"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents",
+      "url": "https://arxiv.org/abs/2601.16746",
+      "authors": [
+        "Wang, Yuhang",
+        "Shi, Yuling",
+        "Yang, Mo",
+        "Zhang, Rongrui",
+        "He, Shilin",
+        "Lian, Heng",
+        "Chen, Yuting",
+        "Ye, Siyu",
+        "Cai, Kai",
+        "Gu, Xiaodong"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-swe-pruner. Referenced explicit arXiv versions: v4. First arXiv submission: 2026-01-23. Metadata revision date: 2026-05-07. Metadata page latest version: v4.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-01-23",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-05-07",
+      "latest_version_in_submission_history": "v4",
+      "metadata_source": "https://arxiv.org/abs/2601.16746",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "3b65f4b797436550246b886a5c986f658a53014ddad23e42f7839cdd53e73bf9",
+      "citation_meta": {
+        "citation_title": [
+          "SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents"
+        ],
+        "citation_author": [
+          "Wang, Yuhang",
+          "Shi, Yuling",
+          "Yang, Mo",
+          "Zhang, Rongrui",
+          "He, Shilin",
+          "Lian, Heng",
+          "Chen, Yuting",
+          "Ye, Siyu",
+          "Cai, Kai",
+          "Gu, Xiaodong"
+        ],
+        "citation_date": [
+          "2026/01/23"
+        ],
+        "citation_online_date": [
+          "2026/05/07"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2601.16746"
+        ],
+        "citation_arxiv_id": [
+          "2601.16746"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2601.16746",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2607_18213",
+      "arxiv_id": "2607.18213",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-swe-pruner-pro",
+          "title": "SWE-Pruner Pro: The Coder LLM Already Knows What to Prune",
+          "year": 2026,
+          "date": "2026-07-20",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2607.18213",
+          "pdf_url": "https://arxiv.org/pdf/2607.18213v1",
+          "kind": "paper",
+          "version_read": "v1"
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "SWE-Pruner Pro: The Coder LLM Already Knows What to Prune",
+      "url": "https://arxiv.org/abs/2607.18213",
+      "authors": [
+        "Wang, Yuhang",
+        "Shi, Yuling",
+        "Zhang, Shaoqiu",
+        "Liang, Jialiang",
+        "He, Shilin",
+        "Ye, Siyu",
+        "Chen, Yuting",
+        "Cai, Kai",
+        "Gu, Xiaodong"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-swe-pruner-pro. Referenced explicit arXiv versions: v1. First arXiv submission: 2026-07-20. Metadata revision date: 2026-07-20. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-07-20",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-07-20",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2607.18213",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "229e4a4f38c26aab566c372fc609a669b05268a38b1a51d81724554611f779c8",
+      "citation_meta": {
+        "citation_title": [
+          "SWE-Pruner Pro: The Coder LLM Already Knows What to Prune"
+        ],
+        "citation_author": [
+          "Wang, Yuhang",
+          "Shi, Yuling",
+          "Zhang, Shaoqiu",
+          "Liang, Jialiang",
+          "He, Shilin",
+          "Ye, Siyu",
+          "Chen, Yuting",
+          "Cai, Kai",
+          "Gu, Xiaodong"
+        ],
+        "citation_date": [
+          "2026/07/20"
+        ],
+        "citation_online_date": [
+          "2026/07/20"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2607.18213"
+        ],
+        "citation_arxiv_id": [
+          "2607.18213"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2607.18213",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2604_11716",
+      "arxiv_id": "2604.11716",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-swe-agile",
+          "title": "SWE-AGILE: A Software Agent Framework for Efficiently Managing Dynamic Reasoning Context",
+          "year": 2026,
+          "date": "2026-04-13",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2604.11716",
+          "pdf_url": "https://arxiv.org/pdf/2604.11716v1",
+          "kind": "paper",
+          "version_read": "v1"
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "SWE-AGILE: A Software Agent Framework for Efficiently Managing Dynamic Reasoning Context",
+      "url": "https://arxiv.org/abs/2604.11716",
+      "authors": [
+        "Lian, Shuquan",
+        "Liu, Juncheng",
+        "Chen, Yazhe",
+        "Chen, Yuhong",
+        "Li, Hui"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-swe-agile. Referenced explicit arXiv versions: v1. First arXiv submission: 2026-04-13. Metadata revision date: 2026-04-13. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-04-13",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-04-13",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2604.11716",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "13f148c2cce9328e534b58a0800bc7a8bcfe991e67b7dd2715502d17a4fb2e1b",
+      "citation_meta": {
+        "citation_title": [
+          "SWE-AGILE: A Software Agent Framework for Efficiently Managing Dynamic Reasoning Context"
+        ],
+        "citation_author": [
+          "Lian, Shuquan",
+          "Liu, Juncheng",
+          "Chen, Yazhe",
+          "Chen, Yuhong",
+          "Li, Hui"
+        ],
+        "citation_date": [
+          "2026/04/13"
+        ],
+        "citation_online_date": [
+          "2026/04/13"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2604.11716"
+        ],
+        "citation_arxiv_id": [
+          "2604.11716"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2604.11716",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2602_11988",
+      "arxiv_id": "2602.11988",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-agents-md",
+          "title": "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?",
+          "year": 2026,
+          "date": "2026-02-12",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2602.11988",
+          "pdf_url": "https://arxiv.org/pdf/2602.11988v3",
+          "kind": "paper",
+          "version_read": "v3"
+        }
+      ],
+      "referenced_versions": [
+        "v3"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?",
+      "url": "https://arxiv.org/abs/2602.11988",
+      "authors": [
+        "Gloaguen, Thibaud",
+        "Mündler-Sasahara, Niels",
+        "Müller, Mark Niklas",
+        "Raychev, Veselin",
+        "Vechev, Martin"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-agents-md. Referenced explicit arXiv versions: v3. First arXiv submission: 2026-02-12. Metadata revision date: 2026-09-29. Metadata page latest version: v3.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-02-12",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-09-29",
+      "latest_version_in_submission_history": "v3",
+      "metadata_source": "https://arxiv.org/abs/2602.11988",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "1320805f0558ad69bc0b1ab3c3a2fb4339da77a0b074e07c9186911a851aad94",
+      "citation_meta": {
+        "citation_title": [
+          "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?"
+        ],
+        "citation_author": [
+          "Gloaguen, Thibaud",
+          "Mündler-Sasahara, Niels",
+          "Müller, Mark Niklas",
+          "Raychev, Veselin",
+          "Vechev, Martin"
+        ],
+        "citation_date": [
+          "2026/02/12"
+        ],
+        "citation_online_date": [
+          "2026/09/29"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2602.11988"
+        ],
+        "citation_arxiv_id": [
+          "2602.11988"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2602.11988",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2609_32459",
+      "arxiv_id": "2609.32459",
+      "source_records": [
+        {
+          "source_file": "sources/architectures.json",
+          "id": "arch-nanoharness",
+          "title": "Beyond the Model: Demystifying Harness Effects in Software Engineering Agents",
+          "year": 2026,
+          "date": "2026-09-26",
+          "date_semantics": "first arXiv submission date",
+          "url": "https://arxiv.org/abs/2609.32459",
+          "pdf_url": "https://arxiv.org/pdf/2609.32459v1",
+          "kind": "paper",
+          "version_read": "v1"
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Beyond the Model: Demystifying Harness Effects in Software Engineering Agents",
+      "url": "https://arxiv.org/abs/2609.32459",
+      "authors": [
+        "Hu, Haichuan",
+        "Zhang, Quanjun",
+        "Yu, Shengcheng",
+        "Chen, Zhifei",
+        "Luo, Tianyu",
+        "Fang, Chunrong",
+        "Chen, Zhenyu",
+        "Xiao, Liang"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: arch-nanoharness. Referenced explicit arXiv versions: v1. First arXiv submission: 2026-09-26. Metadata revision date: 2026-09-26. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-09-26",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-09-26",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2609.32459",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "328efb66197f797eb25dba2ba1b9fdc2f618b1c5c6a957e4c74a61a030044d84",
+      "citation_meta": {
+        "citation_title": [
+          "Beyond the Model: Demystifying Harness Effects in Software Engineering Agents"
+        ],
+        "citation_author": [
+          "Hu, Haichuan",
+          "Zhang, Quanjun",
+          "Yu, Shengcheng",
+          "Chen, Zhifei",
+          "Luo, Tianyu",
+          "Fang, Chunrong",
+          "Chen, Zhenyu",
+          "Xiao, Liang"
+        ],
+        "citation_date": [
+          "2026/09/26"
+        ],
+        "citation_online_date": [
+          "2026/09/26"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2609.32459"
+        ],
+        "citation_arxiv_id": [
+          "2609.32459"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2609.32459",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2501_14723",
+      "arxiv_id": "2501.14723",
+      "source_records": [
+        {
+          "source_file": "sources/verification.json",
+          "id": "V02",
+          "title": "CodeMonkeys: Scaling Test-Time Compute for Software Engineering",
+          "year": 2025,
+          "date": "2025-02-03",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2501.14723v2",
+          "pdf_url": "https://arxiv.org/pdf/2501.14723v2",
+          "kind": "research paper, arXiv v2",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v2"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "CodeMonkeys: Scaling Test-Time Compute for Software Engineering",
+      "url": "https://arxiv.org/abs/2501.14723",
+      "authors": [
+        "Ehrlich, Ryan",
+        "Brown, Bradley",
+        "Juravsky, Jordan",
+        "Clark, Ronald",
+        "Ré, Christopher",
+        "Mirhoseini, Azalia"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: V02. Referenced explicit arXiv versions: v2. First arXiv submission: 2025-01-24. Metadata revision date: 2025-02-03. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-01-24",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-02-03",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2501.14723",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "355d27a3ded07e0c187f4c254364690bdbe1766d47adc4687f368070aba18638",
+      "citation_meta": {
+        "citation_title": [
+          "CodeMonkeys: Scaling Test-Time Compute for Software Engineering"
+        ],
+        "citation_author": [
+          "Ehrlich, Ryan",
+          "Brown, Bradley",
+          "Juravsky, Jordan",
+          "Clark, Ronald",
+          "Ré, Christopher",
+          "Mirhoseini, Azalia"
+        ],
+        "citation_date": [
+          "2025/01/24"
+        ],
+        "citation_online_date": [
+          "2025/02/03"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2501.14723"
+        ],
+        "citation_arxiv_id": [
+          "2501.14723"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2501.14723",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2410_20285",
+      "arxiv_id": "2410.20285",
+      "source_records": [
+        {
+          "source_file": "sources/verification.json",
+          "id": "V03",
+          "title": "SWE-Search: Enhancing Software Agents with Monte Carlo Tree Search and Iterative Refinement",
+          "year": 2025,
+          "date": "2025-04-02",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2410.20285v6",
+          "pdf_url": "https://arxiv.org/pdf/2410.20285v6",
+          "kind": "ICLR 2025 research paper, arXiv v6",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v6"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "SWE-Search: Enhancing Software Agents with Monte Carlo Tree Search and Iterative Refinement",
+      "url": "https://arxiv.org/abs/2410.20285",
+      "authors": [
+        "Antoniades, Antonis",
+        "Örwall, Albert",
+        "Zhang, Kexun",
+        "Xie, Yuxi",
+        "Goyal, Anirudh",
+        "Wang, William"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: V03. Referenced explicit arXiv versions: v6. First arXiv submission: 2024-10-26. Metadata revision date: 2025-04-02. Metadata page latest version: v6. Source-record publication year(s) 2025 differ from arXiv first-submission year; publication and repository deposit dates are distinct.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2024-10-26",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-04-02",
+      "latest_version_in_submission_history": "v6",
+      "metadata_source": "https://arxiv.org/abs/2410.20285",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "ef917772bfb2b04eb9d78f239ef2b7f23a4636d2be4cecc80d14f45a1778f9cc",
+      "citation_meta": {
+        "citation_title": [
+          "SWE-Search: Enhancing Software Agents with Monte Carlo Tree Search and Iterative Refinement"
+        ],
+        "citation_author": [
+          "Antoniades, Antonis",
+          "Örwall, Albert",
+          "Zhang, Kexun",
+          "Xie, Yuxi",
+          "Goyal, Anirudh",
+          "Wang, William"
+        ],
+        "citation_date": [
+          "2024/10/26"
+        ],
+        "citation_online_date": [
+          "2025/04/02"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2410.20285"
+        ],
+        "citation_arxiv_id": [
+          "2410.20285"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2410.20285",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2406_12952",
+      "arxiv_id": "2406.12952",
+      "source_records": [
+        {
+          "source_file": "sources/verification.json",
+          "id": "V04",
+          "title": "SWT-Bench: Testing and Validating Real-World Bug-Fixes with Code Agents",
+          "year": 2024,
+          "date": "2025-02-07",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2406.12952v3",
+          "pdf_url": "https://arxiv.org/pdf/2406.12952v3",
+          "kind": "NeurIPS 2024 research paper, arXiv v3",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v3"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "SWT-Bench: Testing and Validating Real-World Bug-Fixes with Code Agents",
+      "url": "https://arxiv.org/abs/2406.12952",
+      "authors": [
+        "Mündler, Niels",
+        "Müller, Mark Niklas",
+        "He, Jingxuan",
+        "Vechev, Martin"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: V04. Referenced explicit arXiv versions: v3. First arXiv submission: 2024-06-18. Metadata revision date: 2025-02-07. Metadata page latest version: v3.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2024-06-18",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-02-07",
+      "latest_version_in_submission_history": "v3",
+      "metadata_source": "https://arxiv.org/abs/2406.12952",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "bb45c2f3c7c2c7126488ac34357dae80a0a8bdc5e75304ee2f70a9bf8a00ad81",
+      "citation_meta": {
+        "citation_title": [
+          "SWT-Bench: Testing and Validating Real-World Bug-Fixes with Code Agents"
+        ],
+        "citation_author": [
+          "Mündler, Niels",
+          "Müller, Mark Niklas",
+          "He, Jingxuan",
+          "Vechev, Martin"
+        ],
+        "citation_date": [
+          "2024/06/18"
+        ],
+        "citation_online_date": [
+          "2025/02/07"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2406.12952"
+        ],
+        "citation_arxiv_id": [
+          "2406.12952"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2406.12952",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2411_18015",
+      "arxiv_id": "2411.18015",
+      "source_records": [
+        {
+          "source_file": "sources/verification.json",
+          "id": "V05",
+          "title": "AEGIS: An Agent-based Framework for General Bug Reproduction from Issue Descriptions",
+          "year": 2024,
+          "date": "2024-11-27",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2411.18015v1",
+          "pdf_url": "https://chao-peng.github.io/publication/arxiv24aegis/arXiv24AEGIS.pdf",
+          "kind": "research preprint, arXiv v1",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "AEGIS: An Agent-based Framework for General Bug Reproduction from Issue Descriptions",
+      "url": "https://arxiv.org/abs/2411.18015",
+      "authors": [
+        "Wang, Xinchen",
+        "Gao, Pengfei",
+        "Meng, Xiangxin",
+        "Peng, Chao",
+        "Hu, Ruida",
+        "Lin, Yun",
+        "Gao, Cuiyun"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: V05. Referenced explicit arXiv versions: v1. First arXiv submission: 2024-11-27. Metadata revision date: 2024-11-27. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2024-11-27",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2024-11-27",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2411.18015",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "561da2de362b983d5cd991a14c224508617d4f384cd4c9c0a8301ca339535ea7",
+      "citation_meta": {
+        "citation_title": [
+          "AEGIS: An Agent-based Framework for General Bug Reproduction from Issue Descriptions"
+        ],
+        "citation_author": [
+          "Wang, Xinchen",
+          "Gao, Pengfei",
+          "Meng, Xiangxin",
+          "Peng, Chao",
+          "Hu, Ruida",
+          "Lin, Yun",
+          "Gao, Cuiyun"
+        ],
+        "citation_date": [
+          "2024/11/27"
+        ],
+        "citation_online_date": [
+          "2024/11/27"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2411.18015"
+        ],
+        "citation_arxiv_id": [
+          "2411.18015"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2411.18015",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2502_14382",
+      "arxiv_id": "2502.14382",
+      "source_records": [
+        {
+          "source_file": "sources/verification.json",
+          "id": "V06",
+          "title": "S*: Test Time Scaling for Code Generation",
+          "year": 2025,
+          "date": "2025-02-20",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2502.14382v1",
+          "pdf_url": "https://arxiv.org/pdf/2502.14382v1",
+          "kind": "research paper, arXiv v1",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "S*: Test Time Scaling for Code Generation",
+      "url": "https://arxiv.org/abs/2502.14382",
+      "authors": [
+        "Li, Dacheng",
+        "Cao, Shiyi",
+        "Cao, Chengkun",
+        "Li, Xiuyu",
+        "Tan, Shangyin",
+        "Keutzer, Kurt",
+        "Xing, Jiarong",
+        "Gonzalez, Joseph E.",
+        "Stoica, Ion"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: V06. Referenced explicit arXiv versions: v1. First arXiv submission: 2025-02-20. Metadata revision date: 2025-02-20. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-02-20",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-02-20",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2502.14382",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "7910eca7c2ab11780cb58a161e1827ef1dfa24d51a90abe2a3ef06e2207ff171",
+      "citation_meta": {
+        "citation_title": [
+          "S*: Test Time Scaling for Code Generation"
+        ],
+        "citation_author": [
+          "Li, Dacheng",
+          "Cao, Shiyi",
+          "Cao, Chengkun",
+          "Li, Xiuyu",
+          "Tan, Shangyin",
+          "Keutzer, Kurt",
+          "Xing, Jiarong",
+          "Gonzalez, Joseph E.",
+          "Stoica, Ion"
+        ],
+        "citation_date": [
+          "2025/02/20"
+        ],
+        "citation_online_date": [
+          "2025/02/20"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2502.14382"
+        ],
+        "citation_arxiv_id": [
+          "2502.14382"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2502.14382",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2407_21787",
+      "arxiv_id": "2407.21787",
+      "source_records": [
+        {
+          "source_file": "sources/verification.json",
+          "id": "V07",
+          "title": "Large Language Monkeys: Scaling Inference Compute with Repeated Sampling",
+          "year": 2024,
+          "date": "2024-12-30",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2407.21787v3",
+          "pdf_url": "https://arxiv.org/pdf/2407.21787v3",
+          "kind": "research paper, arXiv v3",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v3"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Large Language Monkeys: Scaling Inference Compute with Repeated Sampling",
+      "url": "https://arxiv.org/abs/2407.21787",
+      "authors": [
+        "Brown, Bradley",
+        "Juravsky, Jordan",
+        "Ehrlich, Ryan",
+        "Clark, Ronald",
+        "Le, Quoc V.",
+        "Ré, Christopher",
+        "Mirhoseini, Azalia"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: V07. Referenced explicit arXiv versions: v3. First arXiv submission: 2024-07-31. Metadata revision date: 2024-12-30. Metadata page latest version: v3.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2024-07-31",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2024-12-30",
+      "latest_version_in_submission_history": "v3",
+      "metadata_source": "https://arxiv.org/abs/2407.21787",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "922be22acaa0999ba5690c50a680d29228db6c0e73aa6c89ffb769acb7cab68c",
+      "citation_meta": {
+        "citation_title": [
+          "Large Language Monkeys: Scaling Inference Compute with Repeated Sampling"
+        ],
+        "citation_author": [
+          "Brown, Bradley",
+          "Juravsky, Jordan",
+          "Ehrlich, Ryan",
+          "Clark, Ronald",
+          "Le, Quoc V.",
+          "Ré, Christopher",
+          "Mirhoseini, Azalia"
+        ],
+        "citation_date": [
+          "2024/07/31"
+        ],
+        "citation_online_date": [
+          "2024/12/30"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2407.21787"
+        ],
+        "citation_arxiv_id": [
+          "2407.21787"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2407.21787",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2601_04171",
+      "arxiv_id": "2601.04171",
+      "source_records": [
+        {
+          "source_file": "sources/verification.json",
+          "id": "V08",
+          "title": "Agentic Rubrics as Contextual Verifiers for SWE Agents",
+          "year": 2026,
+          "date": "2026-01-07",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2601.04171v1",
+          "pdf_url": "https://arxiv.org/pdf/2601.04171v1",
+          "kind": "research paper, arXiv v1; ICLR 2026 workshop version also available",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Agentic Rubrics as Contextual Verifiers for SWE Agents",
+      "url": "https://arxiv.org/abs/2601.04171",
+      "authors": [
+        "Raghavendra, Mohit",
+        "Gunjal, Anisha",
+        "Liu, Bing",
+        "He, Yunzhong"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: V08. Referenced explicit arXiv versions: v1. First arXiv submission: 2026-01-07. Metadata revision date: 2026-01-07. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-01-07",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-01-07",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2601.04171",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "69793bfa8a9829c846db7661cf75e62bfb3866a66ab574eb011d464ff27737c5",
+      "citation_meta": {
+        "citation_title": [
+          "Agentic Rubrics as Contextual Verifiers for SWE Agents"
+        ],
+        "citation_author": [
+          "Raghavendra, Mohit",
+          "Gunjal, Anisha",
+          "Liu, Bing",
+          "He, Yunzhong"
+        ],
+        "citation_date": [
+          "2026/01/07"
+        ],
+        "citation_online_date": [
+          "2026/01/07"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2601.04171"
+        ],
+        "citation_arxiv_id": [
+          "2601.04171"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2601.04171",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2602_07900",
+      "arxiv_id": "2602.07900",
+      "source_records": [
+        {
+          "source_file": "sources/verification.json",
+          "id": "V09",
+          "title": "Rethinking the Value of Agent-Generated Tests for LLM-Based Software Engineering Agents",
+          "year": 2026,
+          "date": "2026-04-09",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2602.07900v2",
+          "pdf_url": "https://arxiv.org/pdf/2602.07900v2",
+          "kind": "research preprint, arXiv v2",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v2"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Rethinking the Value of Agent-Generated Tests for LLM-Based Software Engineering Agents",
+      "url": "https://arxiv.org/abs/2602.07900",
+      "authors": [
+        "Chen, Zhi",
+        "Sun, Zhensu",
+        "Shi, Yuling",
+        "Peng, Chao",
+        "Gu, Xiaodong",
+        "Lo, David",
+        "Jiang, Lingxiao"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: V09. Referenced explicit arXiv versions: v2. First arXiv submission: 2026-02-08. Metadata revision date: 2026-04-09. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-02-08",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-04-09",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2602.07900",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "e0bb8c2427d903f484541b8e221e58bf78bf77388ecc0cdc4401bba14a216b8e",
+      "citation_meta": {
+        "citation_title": [
+          "Rethinking the Value of Agent-Generated Tests for LLM-Based Software Engineering Agents"
+        ],
+        "citation_author": [
+          "Chen, Zhi",
+          "Sun, Zhensu",
+          "Shi, Yuling",
+          "Peng, Chao",
+          "Gu, Xiaodong",
+          "Lo, David",
+          "Jiang, Lingxiao"
+        ],
+        "citation_date": [
+          "2026/02/08"
+        ],
+        "citation_online_date": [
+          "2026/04/09"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2602.07900"
+        ],
+        "citation_arxiv_id": [
+          "2602.07900"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2602.07900",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2605_20473",
+      "arxiv_id": "2605.20473",
+      "source_records": [
+        {
+          "source_file": "sources/verification.json",
+          "id": "V10",
+          "title": "Code Generation by Differential Test Time Scaling",
+          "year": 2026,
+          "date": "2026-05-19",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2605.20473v1",
+          "pdf_url": "https://arxiv.org/pdf/2605.20473v1",
+          "kind": "research preprint, arXiv v1",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Code Generation by Differential Test Time Scaling",
+      "url": "https://arxiv.org/abs/2605.20473",
+      "authors": [
+        "He, Yifeng",
+        "Wang, Ethan",
+        "Wang, Jicheng",
+        "Ouyang, Xuanxin",
+        "Chen, Hao"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: V10. Referenced explicit arXiv versions: v1. First arXiv submission: 2026-05-19. Metadata revision date: 2026-05-19. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-05-19",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-05-19",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2605.20473",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "fcf62e85488348a6765345bd66ae2bc9ce8268ff87209731a09aff48b5b6dbfc",
+      "citation_meta": {
+        "citation_title": [
+          "Code Generation by Differential Test Time Scaling"
+        ],
+        "citation_author": [
+          "He, Yifeng",
+          "Wang, Ethan",
+          "Wang, Jicheng",
+          "Ouyang, Xuanxin",
+          "Chen, Hao"
+        ],
+        "citation_date": [
+          "2026/05/19"
+        ],
+        "citation_online_date": [
+          "2026/05/19"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2605.20473"
+        ],
+        "citation_arxiv_id": [
+          "2605.20473"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2605.20473",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2608_22191",
+      "arxiv_id": "2608.22191",
+      "source_records": [
+        {
+          "source_file": "sources/verification.json",
+          "id": "V11",
+          "title": "Disagree to Explore, Agree to Commit: Routing-Guided Test-Time Scaling for Software Agents",
+          "year": 2026,
+          "date": "2026-08-23",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2608.22191v1",
+          "pdf_url": "https://arxiv.org/pdf/2608.22191v1",
+          "kind": "research preprint, arXiv v1",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Disagree to Explore, Agree to Commit: Routing-Guided Test-Time Scaling for Software Agents",
+      "url": "https://arxiv.org/abs/2608.22191",
+      "authors": [
+        "Chen, Kang",
+        "Nian, Junjie",
+        "Cao, Yixin",
+        "Jiang, Yugang"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: V11. Referenced explicit arXiv versions: v1. First arXiv submission: 2026-08-23. Metadata revision date: 2026-08-23. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-08-23",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-08-23",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2608.22191",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "02aca4949eb38355f2e481cb94132078280eff1ffa002d25e4e7aaf940705055",
+      "citation_meta": {
+        "citation_title": [
+          "Disagree to Explore, Agree to Commit: Routing-Guided Test-Time Scaling for Software Agents"
+        ],
+        "citation_author": [
+          "Chen, Kang",
+          "Nian, Junjie",
+          "Cao, Yixin",
+          "Jiang, Yugang"
+        ],
+        "citation_date": [
+          "2026/08/23"
+        ],
+        "citation_online_date": [
+          "2026/08/23"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2608.22191"
+        ],
+        "citation_arxiv_id": [
+          "2608.22191"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2608.22191",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2602_23866",
+      "arxiv_id": "2602.23866",
+      "source_records": [
+        {
+          "source_file": "sources/verification.json",
+          "id": "V12",
+          "title": "SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale",
+          "year": 2026,
+          "date": "2026-06-01",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2602.23866v2",
+          "pdf_url": "https://arxiv.org/pdf/2602.23866v2",
+          "kind": "research paper, arXiv v2",
+          "version_read": null
+        },
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE10",
+          "title": "SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale",
+          "year": 2026,
+          "date": "2026-02-27",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2602.23866v2",
+          "pdf_url": "https://arxiv.org/pdf/2602.23866v2",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v2"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale",
+      "url": "https://arxiv.org/abs/2602.23866",
+      "authors": [
+        "Badertdinov, Ibragim",
+        "Nekrashevich, Maksim",
+        "Shevtsov, Anton",
+        "Golubev, Alexander"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: V12, TE10. Referenced explicit arXiv versions: v2. First arXiv submission: 2026-02-27. Metadata revision date: 2026-06-01. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-02-27",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-06-01",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2602.23866",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "8bbd76e19cdd1626096a22d67ee80eb0572ab67c894d489cbd54e6c30cb39106",
+      "citation_meta": {
+        "citation_title": [
+          "SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale"
+        ],
+        "citation_author": [
+          "Badertdinov, Ibragim",
+          "Nekrashevich, Maksim",
+          "Shevtsov, Anton",
+          "Golubev, Alexander"
+        ],
+        "citation_date": [
+          "2026/02/27"
+        ],
+        "citation_online_date": [
+          "2026/06/01"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2602.23866"
+        ],
+        "citation_arxiv_id": [
+          "2602.23866"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2602.23866",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2502_05368",
+      "arxiv_id": "2502.05368",
+      "source_records": [
+        {
+          "source_file": "sources/verification.json",
+          "id": "V13",
+          "title": "Otter: Generating Tests from Issues to Validate SWE Patches",
+          "year": 2025,
+          "date": "2025-05-30",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2502.05368v2",
+          "pdf_url": "https://arxiv.org/pdf/2502.05368v2",
+          "kind": "ICML 2025 research paper, arXiv v2",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v2"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Otter: Generating Tests from Issues to Validate SWE Patches",
+      "url": "https://arxiv.org/abs/2502.05368",
+      "authors": [
+        "Ahmed, Toufique",
+        "Ganhotra, Jatin",
+        "Pan, Rangeet",
+        "Shinnar, Avraham",
+        "Sinha, Saurabh",
+        "Hirzel, Martin"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: V13. Referenced explicit arXiv versions: v2. First arXiv submission: 2025-02-07. Metadata revision date: 2025-05-30. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-02-07",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-05-30",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2502.05368",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "8c1ea48bf0612bf6b2f75852666e6d6dc28b2c87aeea55356e85cfb22d6d926e",
+      "citation_meta": {
+        "citation_title": [
+          "Otter: Generating Tests from Issues to Validate SWE Patches"
+        ],
+        "citation_author": [
+          "Ahmed, Toufique",
+          "Ganhotra, Jatin",
+          "Pan, Rangeet",
+          "Shinnar, Avraham",
+          "Sinha, Saurabh",
+          "Hirzel, Martin"
+        ],
+        "citation_date": [
+          "2025/02/07"
+        ],
+        "citation_online_date": [
+          "2025/05/30"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2502.05368"
+        ],
+        "citation_arxiv_id": [
+          "2502.05368"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2502.05368",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2508_06365",
+      "arxiv_id": "2508.06365",
+      "source_records": [
+        {
+          "source_file": "sources/verification.json",
+          "id": "V14",
+          "title": "Execution-Feedback Driven Test Generation from SWE Issues",
+          "year": 2026,
+          "date": "2026-01-22",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2508.06365v3",
+          "pdf_url": "https://arxiv.org/pdf/2508.06365v3",
+          "kind": "ICSE 2026 research paper, arXiv v3",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v3"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Heterogeneous Prompting and Execution Feedback for SWE Issue Test Generation and Selection",
+      "url": "https://arxiv.org/abs/2508.06365",
+      "authors": [
+        "Ahmed, Toufique",
+        "Ganhotra, Jatin",
+        "Shinnar, Avraham",
+        "Hirzel, Martin"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: V14. Referenced explicit arXiv versions: v3. First arXiv submission: 2025-08-08. Metadata revision date: 2026-01-22. Metadata page latest version: v3. Source-record publication year(s) 2026 differ from arXiv first-submission year; publication and repository deposit dates are distinct.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-08-08",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-01-22",
+      "latest_version_in_submission_history": "v3",
+      "metadata_source": "https://arxiv.org/abs/2508.06365",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "0bfe64a99d396e73276f990d255594a178af1f6c685d9f5d76fd65687d2325b9",
+      "citation_meta": {
+        "citation_title": [
+          "Heterogeneous Prompting and Execution Feedback for SWE Issue Test Generation and Selection"
+        ],
+        "citation_author": [
+          "Ahmed, Toufique",
+          "Ganhotra, Jatin",
+          "Shinnar, Avraham",
+          "Hirzel, Martin"
+        ],
+        "citation_date": [
+          "2025/08/08"
+        ],
+        "citation_online_date": [
+          "2026/01/22"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2508.06365"
+        ],
+        "citation_arxiv_id": [
+          "2508.06365"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2508.06365",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2607_09123",
+      "arxiv_id": "2607.09123",
+      "source_records": [
+        {
+          "source_file": "sources/verification.json",
+          "id": "V15",
+          "title": "ReProAgent: Tool-Augmented Multi-Stage Agentic Generation of Bug Reproduction Tests from Issue Reports",
+          "year": 2026,
+          "date": "2026-07-10",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2607.09123v1",
+          "pdf_url": "https://arxiv.org/pdf/2607.09123v1",
+          "kind": "research preprint, arXiv v1",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "ReProAgent: Tool-Augmented Multi-Stage Agentic Generation of Bug Reproduction Tests from Issue Reports",
+      "url": "https://arxiv.org/abs/2607.09123",
+      "authors": [
+        "Zhang, Quanjun",
+        "Zheng, Yi",
+        "Shang, Ye",
+        "Sun, Weifeng",
+        "Hu, Haichuan",
+        "Fang, Chunrong",
+        "Chen, Zhenyu",
+        "Xiao, Liang"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: V15. Referenced explicit arXiv versions: v1. First arXiv submission: 2026-07-10. Metadata revision date: 2026-07-10. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-07-10",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-07-10",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2607.09123",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "01e108691c28d785a5466b6897c17b5a0035c1bc5779178ddb99530874a50fef",
+      "citation_meta": {
+        "citation_title": [
+          "ReProAgent: Tool-Augmented Multi-Stage Agentic Generation of Bug Reproduction Tests from Issue Reports"
+        ],
+        "citation_author": [
+          "Zhang, Quanjun",
+          "Zheng, Yi",
+          "Shang, Ye",
+          "Sun, Weifeng",
+          "Hu, Haichuan",
+          "Fang, Chunrong",
+          "Chen, Zhenyu",
+          "Xiao, Liang"
+        ],
+        "citation_date": [
+          "2026/07/10"
+        ],
+        "citation_online_date": [
+          "2026/07/10"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2607.09123"
+        ],
+        "citation_arxiv_id": [
+          "2607.09123"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2607.09123",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2502_18449",
+      "arxiv_id": "2502.18449",
+      "source_records": [
+        {
+          "source_file": "sources/verification.json",
+          "id": "V16",
+          "title": "SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution",
+          "year": 2025,
+          "date": "2025-12-01",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2502.18449v2",
+          "pdf_url": "https://arxiv.org/pdf/2502.18449v2",
+          "kind": "NeurIPS 2025 research paper, arXiv v2",
+          "version_read": null
+        },
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE02",
+          "title": "SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution",
+          "year": 2025,
+          "date": "2025-02-25",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2502.18449v1",
+          "pdf_url": "https://arxiv.org/pdf/2502.18449v1",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v2",
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution",
+      "url": "https://arxiv.org/abs/2502.18449",
+      "authors": [
+        "Wei, Yuxiang",
+        "Duchenne, Olivier",
+        "Copet, Jade",
+        "Carbonneaux, Quentin",
+        "Zhang, Lingming",
+        "Fried, Daniel",
+        "Synnaeve, Gabriel",
+        "Singh, Rishabh",
+        "Wang, Sida I."
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: V16, TE02. Referenced explicit arXiv versions: v1, v2. First arXiv submission: 2025-02-25. Metadata revision date: 2025-12-01. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-02-25",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-12-01",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2502.18449",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "72672be524d182a5e91c26552dde4a8a17a75d44843ca4907440244e4bb7fc4a",
+      "citation_meta": {
+        "citation_title": [
+          "SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution"
+        ],
+        "citation_author": [
+          "Wei, Yuxiang",
+          "Duchenne, Olivier",
+          "Copet, Jade",
+          "Carbonneaux, Quentin",
+          "Zhang, Lingming",
+          "Fried, Daniel",
+          "Synnaeve, Gabriel",
+          "Singh, Rishabh",
+          "Wang, Sida I."
+        ],
+        "citation_date": [
+          "2025/02/25"
+        ],
+        "citation_online_date": [
+          "2025/12/01"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2502.18449"
+        ],
+        "citation_arxiv_id": [
+          "2502.18449"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2502.18449",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "source_V17",
+      "arxiv_id": null,
+      "source_records": [
+        {
+          "source_file": "sources/verification.json",
+          "id": "V17",
+          "title": "SWE-Bench Pro V2 official benchmark and protocol update",
+          "year": 2026,
+          "date": "2026-09-22",
+          "date_semantics": null,
+          "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "pdf_url": null,
+          "kind": "official benchmark release page",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [],
+      "metadata_status": "verified_source_record_webpage",
+      "title": "SWE-Bench Pro V2 official benchmark and protocol update",
+      "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+      "authors": [],
+      "entry_type": "misc",
+      "metadata_source": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+      "metadata_evidence": "Title and URL from the existing primary-source research record; no author or publication-date metadata fetched for this web resource.",
+      "author_status": "omitted_unverified_for_nonpaper_webpage",
+      "publication_date": null,
+      "notes": [
+        "Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+      ],
+      "bibtex_note": "Source records: V17. Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+    },
+    {
+      "bibtex_key": "arxiv2412_21139",
+      "arxiv_id": "2412.21139",
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE01",
+          "title": "Training Software Engineering Agents and Verifiers with SWE-Gym",
+          "year": 2024,
+          "date": "2024-12-30",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2412.21139v1",
+          "pdf_url": "https://arxiv.org/pdf/2412.21139v1",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Training Software Engineering Agents and Verifiers with SWE-Gym",
+      "url": "https://arxiv.org/abs/2412.21139",
+      "authors": [
+        "Pan, Jiayi",
+        "Wang, Xingyao",
+        "Neubig, Graham",
+        "Jaitly, Navdeep",
+        "Ji, Heng",
+        "Suhr, Alane",
+        "Zhang, Yizhe"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: TE01. Referenced explicit arXiv versions: v1. First arXiv submission: 2024-12-30. Metadata revision date: 2025-06-06. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2024-12-30",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-06-06",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2412.21139",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "0a433fc415e680786456b341c3815b834ca7c286a71631110b9c3170c697e6b3",
+      "citation_meta": {
+        "citation_title": [
+          "Training Software Engineering Agents and Verifiers with SWE-Gym"
+        ],
+        "citation_author": [
+          "Pan, Jiayi",
+          "Wang, Xingyao",
+          "Neubig, Graham",
+          "Jaitly, Navdeep",
+          "Ji, Heng",
+          "Suhr, Alane",
+          "Zhang, Yizhe"
+        ],
+        "citation_date": [
+          "2024/12/30"
+        ],
+        "citation_online_date": [
+          "2025/06/06"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2412.21139"
+        ],
+        "citation_arxiv_id": [
+          "2412.21139"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2412.21139",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2504_21798",
+      "arxiv_id": "2504.21798",
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE03",
+          "title": "SWE-smith: Scaling Data for Software Engineering Agents",
+          "year": 2025,
+          "date": "2025-04-30",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2504.21798v1",
+          "pdf_url": "https://arxiv.org/pdf/2504.21798v1",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "SWE-smith: Scaling Data for Software Engineering Agents",
+      "url": "https://arxiv.org/abs/2504.21798",
+      "authors": [
+        "Yang, John",
+        "Lieret, Kilian",
+        "Jimenez, Carlos E.",
+        "Wettig, Alexander",
+        "Khandpur, Kabir",
+        "Zhang, Yanzhe",
+        "Hui, Binyuan",
+        "Press, Ofir",
+        "Schmidt, Ludwig",
+        "Yang, Diyi"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: TE03. Referenced explicit arXiv versions: v1. First arXiv submission: 2025-04-30. Metadata revision date: 2025-05-21. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-04-30",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-05-21",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2504.21798",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "18084969476db85b1b26960e04be463287c51cc582df90f8476679faa29a73b2",
+      "citation_meta": {
+        "citation_title": [
+          "SWE-smith: Scaling Data for Software Engineering Agents"
+        ],
+        "citation_author": [
+          "Yang, John",
+          "Lieret, Kilian",
+          "Jimenez, Carlos E.",
+          "Wettig, Alexander",
+          "Khandpur, Kabir",
+          "Zhang, Yanzhe",
+          "Hui, Binyuan",
+          "Press, Ofir",
+          "Schmidt, Ludwig",
+          "Yang, Diyi"
+        ],
+        "citation_date": [
+          "2025/04/30"
+        ],
+        "citation_online_date": [
+          "2025/05/21"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2504.21798"
+        ],
+        "citation_arxiv_id": [
+          "2504.21798"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2504.21798",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2504_07164",
+      "arxiv_id": "2504.07164",
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE04",
+          "title": "R2E-Gym: Procedural Environments and Hybrid Verifiers for Scaling Open-Weights SWE Agents",
+          "year": 2025,
+          "date": "2025-04-09",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2504.07164v1",
+          "pdf_url": "https://arxiv.org/pdf/2504.07164v1",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "R2E-Gym: Procedural Environments and Hybrid Verifiers for Scaling Open-Weights SWE Agents",
+      "url": "https://arxiv.org/abs/2504.07164",
+      "authors": [
+        "Jain, Naman",
+        "Singh, Jaskirat",
+        "Shetty, Manish",
+        "Zheng, Liang",
+        "Sen, Koushik",
+        "Stoica, Ion"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: TE04. Referenced explicit arXiv versions: v1. First arXiv submission: 2025-04-09. Metadata revision date: 2025-04-09. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-04-09",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-04-09",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2504.07164",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "fba80fcb0ccc504c98f4f73be20f1f231c90d54f569754c186a7597ed2d38beb",
+      "citation_meta": {
+        "citation_title": [
+          "R2E-Gym: Procedural Environments and Hybrid Verifiers for Scaling Open-Weights SWE Agents"
+        ],
+        "citation_author": [
+          "Jain, Naman",
+          "Singh, Jaskirat",
+          "Shetty, Manish",
+          "Zheng, Liang",
+          "Sen, Koushik",
+          "Stoica, Ion"
+        ],
+        "citation_date": [
+          "2025/04/09"
+        ],
+        "citation_online_date": [
+          "2025/04/09"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2504.07164"
+        ],
+        "citation_arxiv_id": [
+          "2504.07164"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2504.07164",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2506_07636",
+      "arxiv_id": "2506.07636",
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE05",
+          "title": "SWE-Dev: Building Software Engineering Agents with Training and Inference Scaling",
+          "year": 2025,
+          "date": "2025-06-09",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2506.07636v1",
+          "pdf_url": "https://arxiv.org/pdf/2506.07636v1",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "SWE-Dev: Building Software Engineering Agents with Training and Inference Scaling",
+      "url": "https://arxiv.org/abs/2506.07636",
+      "authors": [
+        "Wang, Haoran",
+        "Hou, Zhenyu",
+        "Wei, Yao",
+        "Tang, Jie",
+        "Dong, Yuxiao"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: TE05. Referenced explicit arXiv versions: v1. First arXiv submission: 2025-06-09. Metadata revision date: 2025-06-23. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-06-09",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-06-23",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2506.07636",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "96bd6dd287be5abb8fc723d723f90d8d7b40cd35389deaea14d9c7025e552880",
+      "citation_meta": {
+        "citation_title": [
+          "SWE-Dev: Building Software Engineering Agents with Training and Inference Scaling"
+        ],
+        "citation_author": [
+          "Wang, Haoran",
+          "Hou, Zhenyu",
+          "Wei, Yao",
+          "Tang, Jie",
+          "Dong, Yuxiao"
+        ],
+        "citation_date": [
+          "2025/06/09"
+        ],
+        "citation_online_date": [
+          "2025/06/23"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2506.07636"
+        ],
+        "citation_arxiv_id": [
+          "2506.07636"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2506.07636",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2508_03501",
+      "arxiv_id": "2508.03501",
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE06",
+          "title": "Training Long-Context, Multi-Turn Software Engineering Agents with Reinforcement Learning",
+          "year": 2025,
+          "date": "2025-08-05",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2508.03501v1",
+          "pdf_url": "https://arxiv.org/pdf/2508.03501v1",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Training Long-Context, Multi-Turn Software Engineering Agents with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2508.03501",
+      "authors": [
+        "Golubev, Alexander",
+        "Trofimova, Maria",
+        "Polezhaev, Sergei",
+        "Badertdinov, Ibragim",
+        "Nekrashevich, Maksim",
+        "Shevtsov, Anton",
+        "Karasik, Simon",
+        "Abramov, Sergey",
+        "Andriushchenko, Andrei",
+        "Fisin, Filipp",
+        "Skvortsov, Sergei",
+        "Yangel, Boris"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: TE06. Referenced explicit arXiv versions: v1. First arXiv submission: 2025-08-05. Metadata revision date: 2025-10-10. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-08-05",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-10-10",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2508.03501",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "84fb257488e4162eb4ee0403e98efb7dc201204da89d180f35891b57e0897ba5",
+      "citation_meta": {
+        "citation_title": [
+          "Training Long-Context, Multi-Turn Software Engineering Agents with Reinforcement Learning"
+        ],
+        "citation_author": [
+          "Golubev, Alexander",
+          "Trofimova, Maria",
+          "Polezhaev, Sergei",
+          "Badertdinov, Ibragim",
+          "Nekrashevich, Maksim",
+          "Shevtsov, Anton",
+          "Karasik, Simon",
+          "Abramov, Sergey",
+          "Andriushchenko, Andrei",
+          "Fisin, Filipp",
+          "Skvortsov, Sergei",
+          "Yangel, Boris"
+        ],
+        "citation_date": [
+          "2025/08/05"
+        ],
+        "citation_online_date": [
+          "2025/10/10"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2508.03501"
+        ],
+        "citation_arxiv_id": [
+          "2508.03501"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2508.03501",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2509_23045",
+      "arxiv_id": "2509.23045",
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE07",
+          "title": "Kimi-Dev: Agentless Training as Skill Prior for SWE-Agents",
+          "year": 2025,
+          "date": "2025-09-27",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2509.23045v1",
+          "pdf_url": "https://arxiv.org/pdf/2509.23045v1",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Kimi-Dev: Agentless Training as Skill Prior for SWE-Agents",
+      "url": "https://arxiv.org/abs/2509.23045",
+      "authors": [
+        "Yang, Zonghan",
+        "Wang, Shengjie",
+        "Fu, Kelin",
+        "He, Wenyang",
+        "Xiong, Weimin",
+        "Liu, Yibo",
+        "Miao, Yibo",
+        "Gao, Bofei",
+        "Wang, Yejie",
+        "Ma, Yingwei",
+        "Li, Yanhao",
+        "Liu, Yue",
+        "Hu, Zhenxing",
+        "Zhang, Kaitai",
+        "Wang, Shuyi",
+        "Chen, Huarong",
+        "Sung, Flood",
+        "Liu, Yang",
+        "Gao, Yang",
+        "Yang, Zhilin",
+        "Liu, Tianyu"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: TE07. Referenced explicit arXiv versions: v1. First arXiv submission: 2025-09-27. Metadata revision date: 2025-12-08. Metadata page latest version: v3.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-09-27",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-12-08",
+      "latest_version_in_submission_history": "v3",
+      "metadata_source": "https://arxiv.org/abs/2509.23045",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "28ba025955bc65376b613a802da53c50fadc8ab112e3aeecec717eb3c9de5515",
+      "citation_meta": {
+        "citation_title": [
+          "Kimi-Dev: Agentless Training as Skill Prior for SWE-Agents"
+        ],
+        "citation_author": [
+          "Yang, Zonghan",
+          "Wang, Shengjie",
+          "Fu, Kelin",
+          "He, Wenyang",
+          "Xiong, Weimin",
+          "Liu, Yibo",
+          "Miao, Yibo",
+          "Gao, Bofei",
+          "Wang, Yejie",
+          "Ma, Yingwei",
+          "Li, Yanhao",
+          "Liu, Yue",
+          "Hu, Zhenxing",
+          "Zhang, Kaitai",
+          "Wang, Shuyi",
+          "Chen, Huarong",
+          "Sung, Flood",
+          "Liu, Yang",
+          "Gao, Yang",
+          "Yang, Zhilin",
+          "Liu, Tianyu"
+        ],
+        "citation_date": [
+          "2025/09/27"
+        ],
+        "citation_online_date": [
+          "2025/12/08"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2509.23045"
+        ],
+        "citation_arxiv_id": [
+          "2509.23045"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2509.23045",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2512_18552",
+      "arxiv_id": "2512.18552",
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE08",
+          "title": "Toward Training Superintelligent Software Agents through Self-Play SWE-RL",
+          "year": 2025,
+          "date": "2025-12-21",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2512.18552v1",
+          "pdf_url": "https://arxiv.org/pdf/2512.18552v1",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Toward Training Superintelligent Software Agents through Self-Play SWE-RL",
+      "url": "https://arxiv.org/abs/2512.18552",
+      "authors": [
+        "Wei, Yuxiang",
+        "Sun, Zhiqing",
+        "McMilin, Emily",
+        "Gehring, Jonas",
+        "Zhang, David",
+        "Synnaeve, Gabriel",
+        "Fried, Daniel",
+        "Zhang, Lingming",
+        "Wang, Sida"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: TE08. Referenced explicit arXiv versions: v1. First arXiv submission: 2025-12-21. Metadata revision date: 2026-06-02. Metadata page latest version: v3.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-12-21",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-06-02",
+      "latest_version_in_submission_history": "v3",
+      "metadata_source": "https://arxiv.org/abs/2512.18552",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "2ac6d005e1232403c4b17cb25fa341e2f1502d9ee40f7e00af90bb2322d87349",
+      "citation_meta": {
+        "citation_title": [
+          "Toward Training Superintelligent Software Agents through Self-Play SWE-RL"
+        ],
+        "citation_author": [
+          "Wei, Yuxiang",
+          "Sun, Zhiqing",
+          "McMilin, Emily",
+          "Gehring, Jonas",
+          "Zhang, David",
+          "Synnaeve, Gabriel",
+          "Fried, Daniel",
+          "Zhang, Lingming",
+          "Wang, Sida"
+        ],
+        "citation_date": [
+          "2025/12/21"
+        ],
+        "citation_online_date": [
+          "2026/06/02"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2512.18552"
+        ],
+        "citation_arxiv_id": [
+          "2512.18552"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2512.18552",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2505_20411",
+      "arxiv_id": "2505.20411",
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE09",
+          "title": "SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents",
+          "year": 2025,
+          "date": "2025-05-26",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2505.20411",
+          "pdf_url": "https://arxiv.org/pdf/2505.20411",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents",
+      "url": "https://arxiv.org/abs/2505.20411",
+      "authors": [
+        "Badertdinov, Ibragim",
+        "Golubev, Alexander",
+        "Nekrashevich, Maksim",
+        "Shevtsov, Anton",
+        "Karasik, Simon",
+        "Andriushchenko, Andrei",
+        "Trofimova, Maria",
+        "Litvintseva, Daria",
+        "Yangel, Boris"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: TE09. Referenced explicit arXiv versions: none; source URLs were unversioned. First arXiv submission: 2025-05-26. Metadata revision date: 2025-11-04. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-05-26",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-11-04",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2505.20411",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "a5b4293fcad2c49611e27d8b8e47016aab559cf3780ff76476964f69244f7e13",
+      "citation_meta": {
+        "citation_title": [
+          "SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents"
+        ],
+        "citation_author": [
+          "Badertdinov, Ibragim",
+          "Golubev, Alexander",
+          "Nekrashevich, Maksim",
+          "Shevtsov, Anton",
+          "Karasik, Simon",
+          "Andriushchenko, Andrei",
+          "Trofimova, Maria",
+          "Litvintseva, Daria",
+          "Yangel, Boris"
+        ],
+        "citation_date": [
+          "2025/05/26"
+        ],
+        "citation_online_date": [
+          "2025/11/04"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2505.20411"
+        ],
+        "citation_arxiv_id": [
+          "2505.20411"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2505.20411",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2505_23419",
+      "arxiv_id": "2505.23419",
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE11",
+          "title": "SWE-bench Goes Live!",
+          "year": 2025,
+          "date": "2025-05-29",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2505.23419v1",
+          "pdf_url": "https://arxiv.org/pdf/2505.23419v1",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "SWE-bench Goes Live!",
+      "url": "https://arxiv.org/abs/2505.23419",
+      "authors": [
+        "Zhang, Linghao",
+        "He, Shilin",
+        "Zhang, Chaoyun",
+        "Kang, Yu",
+        "Li, Bowen",
+        "Xie, Chengxing",
+        "Wang, Junhao",
+        "Wang, Maoquan",
+        "Huang, Yufan",
+        "Fu, Shengyu",
+        "Nallipogu, Elsie",
+        "Lin, Qingwei",
+        "Dang, Yingnong",
+        "Rajmohan, Saravan",
+        "Zhang, Dongmei"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: TE11. Referenced explicit arXiv versions: v1. First arXiv submission: 2025-05-29. Metadata revision date: 2025-06-01. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-05-29",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-06-01",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2505.23419",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "855a7d6682383cd2e5ae1ad1f0eb4222e4301b596a550dccc0baa9bec6e8de1c",
+      "citation_meta": {
+        "citation_title": [
+          "SWE-bench Goes Live!"
+        ],
+        "citation_author": [
+          "Zhang, Linghao",
+          "He, Shilin",
+          "Zhang, Chaoyun",
+          "Kang, Yu",
+          "Li, Bowen",
+          "Xie, Chengxing",
+          "Wang, Junhao",
+          "Wang, Maoquan",
+          "Huang, Yufan",
+          "Fu, Shengyu",
+          "Nallipogu, Elsie",
+          "Lin, Qingwei",
+          "Dang, Yingnong",
+          "Rajmohan, Saravan",
+          "Zhang, Dongmei"
+        ],
+        "citation_date": [
+          "2025/05/29"
+        ],
+        "citation_online_date": [
+          "2025/06/01"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2505.23419"
+        ],
+        "citation_arxiv_id": [
+          "2505.23419"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2505.23419",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2504_02605",
+      "arxiv_id": "2504.02605",
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE12",
+          "title": "Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving",
+          "year": 2025,
+          "date": "2025-04-03",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2504.02605v1",
+          "pdf_url": "https://arxiv.org/pdf/2504.02605v1",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving",
+      "url": "https://arxiv.org/abs/2504.02605",
+      "authors": [
+        "Zan, Daoguang",
+        "Huang, Zhirong",
+        "Liu, Wei",
+        "Chen, Hanwu",
+        "Zhang, Linhao",
+        "Xin, Shulin",
+        "Chen, Lu",
+        "Liu, Qi",
+        "Zhong, Xiaojian",
+        "Li, Aoyan",
+        "Liu, Siyao",
+        "Xiao, Yongsheng",
+        "Chen, Liangqiang",
+        "Zhang, Yuyu",
+        "Su, Jing",
+        "Liu, Tianyu",
+        "Long, Rui",
+        "Shen, Kai",
+        "Xiang, Liang"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: TE12. Referenced explicit arXiv versions: v1. First arXiv submission: 2025-04-03. Metadata revision date: 2025-04-03. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-04-03",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-04-03",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2504.02605",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "c2d648b8f74eef0d5d3e3cdf909174bdc0fdf5560c7614997b584f594ff103fa",
+      "citation_meta": {
+        "citation_title": [
+          "Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving"
+        ],
+        "citation_author": [
+          "Zan, Daoguang",
+          "Huang, Zhirong",
+          "Liu, Wei",
+          "Chen, Hanwu",
+          "Zhang, Linhao",
+          "Xin, Shulin",
+          "Chen, Lu",
+          "Liu, Qi",
+          "Zhong, Xiaojian",
+          "Li, Aoyan",
+          "Liu, Siyao",
+          "Xiao, Yongsheng",
+          "Chen, Liangqiang",
+          "Zhang, Yuyu",
+          "Su, Jing",
+          "Liu, Tianyu",
+          "Long, Rui",
+          "Shen, Kai",
+          "Xiang, Liang"
+        ],
+        "citation_date": [
+          "2025/04/03"
+        ],
+        "citation_online_date": [
+          "2025/04/03"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2504.02605"
+        ],
+        "citation_arxiv_id": [
+          "2504.02605"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2504.02605",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "source_TE13",
+      "arxiv_id": null,
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE13",
+          "title": "SWE-bench Multilingual",
+          "year": 2025,
+          "date": null,
+          "date_semantics": null,
+          "url": "https://www.swebench.com/multilingual.html",
+          "pdf_url": null,
+          "kind": "official benchmark page",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [],
+      "metadata_status": "verified_source_record_webpage",
+      "title": "SWE-bench Multilingual",
+      "url": "https://www.swebench.com/multilingual.html",
+      "authors": [],
+      "entry_type": "misc",
+      "metadata_source": "https://www.swebench.com/multilingual.html",
+      "metadata_evidence": "Title and URL from the existing primary-source research record; no author or publication-date metadata fetched for this web resource.",
+      "author_status": "omitted_unverified_for_nonpaper_webpage",
+      "publication_date": null,
+      "notes": [
+        "Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+      ],
+      "bibtex_note": "Source records: TE13. Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+    },
+    {
+      "bibtex_key": "arxiv2509_16941",
+      "arxiv_id": "2509.16941",
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE14",
+          "title": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?",
+          "year": 2025,
+          "date": "2025-09-21",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2509.16941v2",
+          "pdf_url": "https://arxiv.org/pdf/2509.16941v2",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v2"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?",
+      "url": "https://arxiv.org/abs/2509.16941",
+      "authors": [
+        "Deng, Xiang",
+        "Da, Jeff",
+        "Pan, Edwin",
+        "He, Yannis Yiming",
+        "Ide, Charles",
+        "Garg, Kanak",
+        "Lauffer, Niklas",
+        "Park, Andrew",
+        "Pasari, Nitin",
+        "Rane, Chetan",
+        "Sampath, Karmini",
+        "Krishnan, Maya",
+        "Kundurthy, Srivatsa",
+        "Hendryx, Sean",
+        "Wang, Zifan",
+        "Bharadwaj, Vijay",
+        "Holm, Jeff",
+        "Aluri, Raja",
+        "Zhang, Chen Bo Calvin",
+        "Jacobson, Noah",
+        "Liu, Bing",
+        "Kenstler, Brad"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: TE14. Referenced explicit arXiv versions: v2. First arXiv submission: 2025-09-21. Metadata revision date: 2025-11-14. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-09-21",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2025-11-14",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2509.16941",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "21f69a25e615c4223357fe653663aeb94f962732cbbb1277e827bd3014f9df53",
+      "citation_meta": {
+        "citation_title": [
+          "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?"
+        ],
+        "citation_author": [
+          "Deng, Xiang",
+          "Da, Jeff",
+          "Pan, Edwin",
+          "He, Yannis Yiming",
+          "Ide, Charles",
+          "Garg, Kanak",
+          "Lauffer, Niklas",
+          "Park, Andrew",
+          "Pasari, Nitin",
+          "Rane, Chetan",
+          "Sampath, Karmini",
+          "Krishnan, Maya",
+          "Kundurthy, Srivatsa",
+          "Hendryx, Sean",
+          "Wang, Zifan",
+          "Bharadwaj, Vijay",
+          "Holm, Jeff",
+          "Aluri, Raja",
+          "Zhang, Chen Bo Calvin",
+          "Jacobson, Noah",
+          "Liu, Bing",
+          "Kenstler, Brad"
+        ],
+        "citation_date": [
+          "2025/09/21"
+        ],
+        "citation_online_date": [
+          "2025/11/14"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2509.16941"
+        ],
+        "citation_arxiv_id": [
+          "2509.16941"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2509.16941",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "source_TE15",
+      "arxiv_id": null,
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE15",
+          "title": "Why SWE-bench Verified no longer measures frontier coding capabilities",
+          "year": 2026,
+          "date": "2026-02-23",
+          "date_semantics": null,
+          "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+          "pdf_url": null,
+          "kind": "primary provider audit",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [],
+      "metadata_status": "verified_source_record_webpage",
+      "title": "Why SWE-bench Verified no longer measures frontier coding capabilities",
+      "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+      "authors": [],
+      "entry_type": "misc",
+      "metadata_source": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+      "metadata_evidence": "Title and URL from the existing primary-source research record; no author or publication-date metadata fetched for this web resource.",
+      "author_status": "omitted_unverified_for_nonpaper_webpage",
+      "publication_date": null,
+      "notes": [
+        "Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+      ],
+      "bibtex_note": "Source records: TE15. Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+    },
+    {
+      "bibtex_key": "source_TE16",
+      "arxiv_id": null,
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE16",
+          "title": "Separating signal from noise in coding evaluations",
+          "year": 2026,
+          "date": "2026-07-08",
+          "date_semantics": null,
+          "url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations/",
+          "pdf_url": null,
+          "kind": "primary provider audit",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [],
+      "metadata_status": "verified_source_record_webpage",
+      "title": "Separating signal from noise in coding evaluations",
+      "url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations/",
+      "authors": [],
+      "entry_type": "misc",
+      "metadata_source": "https://openai.com/index/separating-signal-from-noise-coding-evaluations/",
+      "metadata_evidence": "Title and URL from the existing primary-source research record; no author or publication-date metadata fetched for this web resource.",
+      "author_status": "omitted_unverified_for_nonpaper_webpage",
+      "publication_date": null,
+      "notes": [
+        "Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+      ],
+      "bibtex_note": "Source records: TE16. Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+    },
+    {
+      "bibtex_key": "arxiv2510_08996",
+      "arxiv_id": "2510.08996",
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE17",
+          "title": "Saving SWE-Bench: A Benchmark Mutation Approach for Realistic Agent Evaluation",
+          "year": 2025,
+          "date": "2025-10-10",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2510.08996v1",
+          "pdf_url": "https://arxiv.org/pdf/2510.08996v1",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Saving SWE-Bench: A Benchmark Mutation Approach for Realistic Agent Evaluation",
+      "url": "https://arxiv.org/abs/2510.08996",
+      "authors": [
+        "Garg, Spandan",
+        "Steenhoek, Benjamin",
+        "Huang, Yufan"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: TE17. Referenced explicit arXiv versions: v1. First arXiv submission: 2025-10-10. Metadata revision date: 2026-01-23. Metadata page latest version: v4.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-10-10",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-01-23",
+      "latest_version_in_submission_history": "v4",
+      "metadata_source": "https://arxiv.org/abs/2510.08996",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "d1c2dcf59050114401fb798d2b9cb45f34df7836310f68cd61b525cf6fb2e994",
+      "citation_meta": {
+        "citation_title": [
+          "Saving SWE-Bench: A Benchmark Mutation Approach for Realistic Agent Evaluation"
+        ],
+        "citation_author": [
+          "Garg, Spandan",
+          "Steenhoek, Benjamin",
+          "Huang, Yufan"
+        ],
+        "citation_date": [
+          "2025/10/10"
+        ],
+        "citation_online_date": [
+          "2026/01/23"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2510.08996"
+        ],
+        "citation_arxiv_id": [
+          "2510.08996"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2510.08996",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2609_11987",
+      "arxiv_id": "2609.11987",
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE18",
+          "title": "Harness or Model? Isolating the Harness Effect in Agentic Coding with a Contamination-Controlled Private Suite",
+          "year": 2026,
+          "date": "2026-09-08",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2609.11987v1",
+          "pdf_url": "https://arxiv.org/pdf/2609.11987v1",
+          "kind": "preprint",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Harness or Model? Isolating the Harness Effect in Agentic Coding with a Contamination-Controlled Private Suite",
+      "url": "https://arxiv.org/abs/2609.11987",
+      "authors": [
+        "Arjmandi, Mohsen"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: TE18. Referenced explicit arXiv versions: v1. First arXiv submission: 2026-09-08. Metadata revision date: 2026-09-08. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-09-08",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-09-08",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2609.11987",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "f55e27dacf188f4c1add978902efd068d56b684d03c7c3a89a3db0e761f00baf",
+      "citation_meta": {
+        "citation_title": [
+          "Harness or Model? Isolating the Harness Effect in Agentic Coding with a Contamination-Controlled Private Suite"
+        ],
+        "citation_author": [
+          "Arjmandi, Mohsen"
+        ],
+        "citation_date": [
+          "2026/09/08"
+        ],
+        "citation_online_date": [
+          "2026/09/08"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2609.11987"
+        ],
+        "citation_arxiv_id": [
+          "2609.11987"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2609.11987",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2609_38885",
+      "arxiv_id": "2609.38885",
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE19",
+          "title": "Doing More with Less Tokens: Hierarchical Reinforcement Learning for Efficient Coding Agents",
+          "year": 2026,
+          "date": "2026-09-30",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2609.38885v1",
+          "pdf_url": "https://arxiv.org/pdf/2609.38885v1",
+          "kind": "preprint",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "Doing More with Less Tokens: Hierarchical Reinforcement Learning for Efficient Coding Agents",
+      "url": "https://arxiv.org/abs/2609.38885",
+      "authors": [
+        "Li, Haobin",
+        "Jiang, Liang",
+        "Huang, Zhenyu",
+        "Yang, Mouxing",
+        "Peng, Xi"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: TE19. Referenced explicit arXiv versions: v1. First arXiv submission: 2026-09-30. Metadata revision date: 2026-09-30. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-09-30",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-09-30",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2609.38885",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "dac4d6d0a8b6377978f8a20652c78f8559503c3c2276a2606da53e2e38ee85e2",
+      "citation_meta": {
+        "citation_title": [
+          "Doing More with Less Tokens: Hierarchical Reinforcement Learning for Efficient Coding Agents"
+        ],
+        "citation_author": [
+          "Li, Haobin",
+          "Jiang, Liang",
+          "Huang, Zhenyu",
+          "Yang, Mouxing",
+          "Peng, Xi"
+        ],
+        "citation_date": [
+          "2026/09/30"
+        ],
+        "citation_online_date": [
+          "2026/09/30"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2609.38885"
+        ],
+        "citation_arxiv_id": [
+          "2609.38885"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2609.38885",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "source_TE20",
+      "arxiv_id": null,
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE20",
+          "title": "DeepSWE: Training a Fully Open-sourced, State-of-the-Art Coding Agent by Scaling RL",
+          "year": 2025,
+          "date": "2025-07-02",
+          "date_semantics": null,
+          "url": "https://www.together.ai/blog/deepswe",
+          "pdf_url": null,
+          "kind": "primary author technical report",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [],
+      "metadata_status": "verified_source_record_webpage",
+      "title": "DeepSWE: Training a Fully Open-sourced, State-of-the-Art Coding Agent by Scaling RL",
+      "url": "https://www.together.ai/blog/deepswe",
+      "authors": [],
+      "entry_type": "misc",
+      "metadata_source": "https://www.together.ai/blog/deepswe",
+      "metadata_evidence": "Title and URL from the existing primary-source research record; no author or publication-date metadata fetched for this web resource.",
+      "author_status": "omitted_unverified_for_nonpaper_webpage",
+      "publication_date": null,
+      "notes": [
+        "Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+      ],
+      "bibtex_note": "Source records: TE20. Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+    },
+    {
+      "bibtex_key": "arxiv2507_23361",
+      "arxiv_id": "2507.23361",
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE21",
+          "title": "SWE-Exp: Experience-Driven Software Issue Resolution",
+          "year": 2025,
+          "date": "2025-07-31",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2507.23361v1",
+          "pdf_url": "https://arxiv.org/pdf/2507.23361v1",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "SWE-Exp: Experience-Driven Software Issue Resolution",
+      "url": "https://arxiv.org/abs/2507.23361",
+      "authors": [
+        "Chen, Silin",
+        "Lin, Shaoxin",
+        "Shi, Yuling",
+        "Lian, Heng",
+        "Gu, Xiaodong",
+        "Yun, Longfei",
+        "Chen, Dong",
+        "Cao, Lin",
+        "Liu, Jiyang",
+        "Xia, Nu",
+        "Wang, Qianxiang"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: TE21. Referenced explicit arXiv versions: v1. First arXiv submission: 2025-07-31. Metadata revision date: 2026-02-02. Metadata page latest version: v2.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2025-07-31",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-02-02",
+      "latest_version_in_submission_history": "v2",
+      "metadata_source": "https://arxiv.org/abs/2507.23361",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "200a57683195f832a332adc3acd1745cde0e67bbf64af691078c49e28ab65ac9",
+      "citation_meta": {
+        "citation_title": [
+          "SWE-Exp: Experience-Driven Software Issue Resolution"
+        ],
+        "citation_author": [
+          "Chen, Silin",
+          "Lin, Shaoxin",
+          "Shi, Yuling",
+          "Lian, Heng",
+          "Gu, Xiaodong",
+          "Yun, Longfei",
+          "Chen, Dong",
+          "Cao, Lin",
+          "Liu, Jiyang",
+          "Xia, Nu",
+          "Wang, Qianxiang"
+        ],
+        "citation_date": [
+          "2025/07/31"
+        ],
+        "citation_online_date": [
+          "2026/02/02"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2507.23361"
+        ],
+        "citation_arxiv_id": [
+          "2507.23361"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2507.23361",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2601_20789",
+      "arxiv_id": "2601.20789",
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE22",
+          "title": "SERA: Soft-Verified Efficient Repository Agents",
+          "year": 2026,
+          "date": "2026-01-28",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2601.20789v3",
+          "pdf_url": "https://arxiv.org/pdf/2601.20789v3",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v3"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "SERA: Soft-Verified Efficient Repository Agents",
+      "url": "https://arxiv.org/abs/2601.20789",
+      "authors": [
+        "Shen, Ethan",
+        "Tormoen, Daniel",
+        "Shah, Saurabh",
+        "Farhadi, Ali",
+        "Dettmers, Tim"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: TE22. Referenced explicit arXiv versions: v3. First arXiv submission: 2026-01-28. Metadata revision date: 2026-05-29. Metadata page latest version: v3.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-01-28",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-05-29",
+      "latest_version_in_submission_history": "v3",
+      "metadata_source": "https://arxiv.org/abs/2601.20789",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "626b6c6bd2f7aac7a41ffeda6d83a3fe99afc3047689671c75126085e972d770",
+      "citation_meta": {
+        "citation_title": [
+          "SERA: Soft-Verified Efficient Repository Agents"
+        ],
+        "citation_author": [
+          "Shen, Ethan",
+          "Tormoen, Daniel",
+          "Shah, Saurabh",
+          "Farhadi, Ali",
+          "Dettmers, Tim"
+        ],
+        "citation_date": [
+          "2026/01/28"
+        ],
+        "citation_online_date": [
+          "2026/05/29"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2601.20789"
+        ],
+        "citation_arxiv_id": [
+          "2601.20789"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2601.20789",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "arxiv2607_07946",
+      "arxiv_id": "2607.07946",
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE23",
+          "title": "DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks",
+          "year": 2026,
+          "date": "2026-07-08",
+          "date_semantics": null,
+          "url": "https://arxiv.org/abs/2607.07946v1",
+          "pdf_url": "https://arxiv.org/pdf/2607.07946v1",
+          "kind": "paper",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [
+        "v1"
+      ],
+      "metadata_status": "verified_primary_arxiv_html",
+      "title": "DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks",
+      "url": "https://arxiv.org/abs/2607.07946",
+      "authors": [
+        "Huang, Wenqi",
+        "Lee, Charley",
+        "Tng, Leonard",
+        "Ge, Serena"
+      ],
+      "entry_type": "misc",
+      "bibtex_note": "Source records: TE23. Referenced explicit arXiv versions: v1. First arXiv submission: 2026-07-08. Metadata revision date: 2026-07-08. Metadata page latest version: v1.",
+      "author_status": "verified_primary_arxiv_html",
+      "publication_date": "2026-07-08",
+      "publication_date_semantics": "first arXiv submission date from citation_date",
+      "latest_revision_date": "2026-07-08",
+      "latest_version_in_submission_history": "v1",
+      "metadata_source": "https://arxiv.org/abs/2607.07946",
+      "metadata_evidence": "arXiv abs HTML meta citation_author, citation_title, citation_date; citation_online_date retained separately when present.",
+      "metadata_http_status": 200,
+      "metadata_html_sha256": "d273e63c1d3adfe78d9a63b47c475be1f3caf7ca4a289bb783b15b6f41bb2196",
+      "citation_meta": {
+        "citation_title": [
+          "DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks"
+        ],
+        "citation_author": [
+          "Huang, Wenqi",
+          "Lee, Charley",
+          "Tng, Leonard",
+          "Ge, Serena"
+        ],
+        "citation_date": [
+          "2026/07/08"
+        ],
+        "citation_online_date": [
+          "2026/07/08"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2607.07946"
+        ],
+        "citation_arxiv_id": [
+          "2607.07946"
+        ]
+      },
+      "fetch_attempts": [
+        {
+          "url": "https://arxiv.org/abs/2607.07946",
+          "status": "success"
+        }
+      ],
+      "metadata_verified_at": "2026-10-03"
+    },
+    {
+      "bibtex_key": "source_TE24",
+      "arxiv_id": null,
+      "source_records": [
+        {
+          "source_file": "sources/training_evaluation.json",
+          "id": "TE24",
+          "title": "Open Coding Agents: Fast, accessible coding agents that adapt to any repo",
+          "year": 2026,
+          "date": "2026-01-27",
+          "date_semantics": null,
+          "url": "https://allenai.org/blog/open-coding-agents",
+          "pdf_url": null,
+          "kind": "primary author technical report",
+          "version_read": null
+        }
+      ],
+      "referenced_versions": [],
+      "metadata_status": "verified_source_record_webpage",
+      "title": "Open Coding Agents: Fast, accessible coding agents that adapt to any repo",
+      "url": "https://allenai.org/blog/open-coding-agents",
+      "authors": [],
+      "entry_type": "misc",
+      "metadata_source": "https://allenai.org/blog/open-coding-agents",
+      "metadata_evidence": "Title and URL from the existing primary-source research record; no author or publication-date metadata fetched for this web resource.",
+      "author_status": "omitted_unverified_for_nonpaper_webpage",
+      "publication_date": null,
+      "notes": [
+        "Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+      ],
+      "bibtex_note": "Source records: TE24. Non-paper web resource retained for completeness. Bibliography date is retrieval date only; publication year and authors omitted."
+    }
+  ],
+  "missing_paper_metadata_keys": [],
+  "title_metadata_differences": [
+    {
+      "key": "arxiv2503_22424",
+      "record_id": "arch-cosil",
+      "record_title": "CoSIL: Software Issue Localization via LLM-Driven Code Repository Graph Searching",
+      "metadata_title": "Issue Localization via LLM-Driven Iterative Code Graph Searching"
+    },
+    {
+      "key": "arxiv2508_06365",
+      "record_id": "V14",
+      "record_title": "Execution-Feedback Driven Test Generation from SWE Issues",
+      "metadata_title": "Heterogeneous Prompting and Execution Feedback for SWE Issue Test Generation and Selection"
+    }
+  ],
+  "source_year_vs_arxiv_deposit_differences": [
+    {
+      "key": "arxiv1811_04211",
+      "source_years": [
+        "2017"
+      ],
+      "arxiv_date": "2018-11-10"
+    },
+    {
+      "key": "arxiv2410_20285",
+      "source_years": [
+        "2025"
+      ],
+      "arxiv_date": "2024-10-26"
+    },
+    {
+      "key": "arxiv2508_06365",
+      "source_years": [
+        "2026"
+      ],
+      "arxiv_date": "2025-08-08"
+    }
+  ],
+  "excluded_records": []
+}

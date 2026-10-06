@@ -1,0 +1,31 @@
+.env
+.env.*
+!.env.example
+.runtime/
+__pycache__/
+.venv/
+.cache/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.DS_Store
+*.log
+*.zip
+*.partial
+*.pem
+*.key
+/runs/
+/artifacts/
+
+# Historical local experiments retain their original evidence and paths.
+/experiments/*
+!/experiments/README.md
+!/experiments/results.csv
+
+# Reference paper downloads are local caches, not source code.
+/research/**/papers/
+/research/**/sources/*_fulltext/
+/research/**/sources/root_snapshots/

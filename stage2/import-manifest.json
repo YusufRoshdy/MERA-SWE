@@ -1,0 +1,63 @@
+{
+  "import_date": "2026-11-07",
+  "source_archive": "submission.zip",
+  "source_archive_sha256": "e35f50eb9010e2f0ffe5391c9a34336499e915b0495c7b7c27e2a11e239a9191",
+  "status": "User-reported latest successful Stage 2 submission; no score or evaluator logs were included.",
+  "preservation": "All nine extracted files retain their original bytes; inference/test.sh retains its executable bit.",
+  "files": [
+    {
+      "path": "submission.yaml",
+      "sha256": "874619e247136d53b42b3272d2789547bf5a66e212adf03d0195ac6f87b71d0a",
+      "size_bytes": 44,
+      "executable": false
+    },
+    {
+      "path": "custom_agent/__init__.py",
+      "sha256": "2e8eba668d7bb26837111974d7eddfa0632cf6ff2a2d2a097bd76512ccf85e64",
+      "size_bytes": 372,
+      "executable": false
+    },
+    {
+      "path": "custom_agent/opencode_agent.py",
+      "sha256": "d4e47dc335edfc480313ad120f52fb9765d89531ac8cc576e0827df4f707f0ef",
+      "size_bytes": 23928,
+      "executable": false
+    },
+    {
+      "path": "custom_agent/host_agent_base.py",
+      "sha256": "0f26ae9269fe36c31854e958d603c4e36327abfb26384c32eb2af9abbe7ad777",
+      "size_bytes": 30248,
+      "executable": false
+    },
+    {
+      "path": "custom_agent/react_bash_agent.py",
+      "sha256": "8bb17d7960ba0676bc872321fa35bb4f92db4ad2b4bc5139837a86ce341c08bc",
+      "size_bytes": 412,
+      "executable": false
+    },
+    {
+      "path": "inference/test.sh",
+      "sha256": "9aea33e16cd4b7584ee3fbf45ce49da12bbffb74851b5c78f2c3abbf927ff0fa",
+      "size_bytes": 4365,
+      "executable": true
+    },
+    {
+      "path": "inference/Dockerfile",
+      "sha256": "2367f4d403c5fb098261edd8682a6e54be196b2a941117d23efffd39f92a28f7",
+      "size_bytes": 1137,
+      "executable": false
+    },
+    {
+      "path": "inference/.dockerignore",
+      "sha256": "08bb7a70af4ae5a9c15226f499f2e76055ebd521550f87eb102a1316cdb9df38",
+      "size_bytes": 14,
+      "executable": false
+    },
+    {
+      "path": "inference/README.md",
+      "sha256": "85a81123d24c70138af97faed36b2ec5969419a70564948aba8396ed0f691e7f",
+      "size_bytes": 540,
+      "executable": false
+    }
+  ]
+}

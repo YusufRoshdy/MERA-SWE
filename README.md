@@ -1,5 +1,11 @@
 # MERA-SWE
 
+The latest user-reported successful Stage 2 submission is preserved in
+[`stage2/`](stage2/README.md): Muse-Glimmer-30B served by vLLM and a custom
+host-side agent with OpenCode-style tools. Its source files are unchanged from
+the imported archive; the import manifest records their hashes. The harness
+and Luna results documented below describe the earlier Stage 1 workflow.
+
 Team experiments for the SWE-MERA Challenge. This repository provides a portable
 Harbor launcher, pinned Mini SWE Agent installation, Luna profiles, visible
 verification, submission validation, and a small experiment ledger.

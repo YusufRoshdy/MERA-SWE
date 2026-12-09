@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mera-swe"
+version = "0.1.0"
+description = "Reproducible team experiments for the SWE-MERA Challenge"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "harbor==0.22.0",
+  "mini-swe-agent==2.4.6",
+  "litellm==1.98.0",
+  "openai==2.54.0",
+  "pyyaml>=6,<7",
+  "python-dotenv>=1,<2",
+  "orjson>=3,<4",
+  "fastapi>=0.115,<1",
+]
+
+[project.scripts]
+mera-swe = "mera_swe.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8,<9"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mera_swe"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

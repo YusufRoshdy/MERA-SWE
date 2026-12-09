@@ -1,0 +1,3 @@
+[submodule "upstream/SWE-MERA-CHALLENGE"]
+	path = upstream/SWE-MERA-CHALLENGE
+	url = https://github.com/MERA-Evaluation/SWE-MERA-CHALLENGE.git

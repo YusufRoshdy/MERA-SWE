@@ -1,17 +1,36 @@
 # MERA-SWE
 
-Team experiments for the SWE-MERA Challenge. This repository provides a portable
-Harbor launcher, pinned Mini SWE Agent installation, Luna profiles, visible
-verification, submission validation, and a small experiment ledger.
+This repository contains the GPT-6 Luna experiment harness for the SWE-MERA
+Challenge. It includes a Harbor launcher, a pinned Mini SWE Agent installation,
+baseline and verification profiles, and a submission validator.
 
 The public dataset is a Git submodule pinned to
 `a66dec902ecf72d614bd96a3fa0d4ded857ffef7`: 49 tasks, comprising 18 Go,
 16 Python, and 15 PHP tasks. Each run gives each task one fresh agent attempt.
-The first submitted GPT-6 Luna baseline passed 23/49 locally; the user reported a
-challenge score of **0.449**. The latest verification/retry experiment received a
-user-reported online score of **0.4082** (20/49), two tasks below the first online
-baseline. See [the experiment ledger](experiments/README.md) for local grading
-differences and provenance.
+
+| Submitted run | Reported challenge score | Original local grading |
+| --- | ---: | --- |
+| Luna baseline | 0.449 (22/49) | 23 passes across 49 graded tasks |
+| Luna with visible verification and retries | 0.4082 (20/49) | 19 passes across 48 graded tasks, with one verifier timeout |
+
+See the [experiment ledger](experiments/README.md) for the run settings and grading
+provenance.
+
+## Offline review
+
+Install Git and uv, then clone the repository with its pinned submodule. The
+checks below run offline.
+
+```bash
+git clone --recurse-submodules https://github.com/YusufRoshdy/MERA-SWE.git
+cd MERA-SWE
+uv run --locked pytest
+uv run --locked mera-swe doctor --offline
+uv run --locked mera-swe run --config configs/luna-baseline.yaml \
+  --run-id review-baseline --full --dry-run
+uv run --locked mera-swe run --config configs/luna-verified.yaml \
+  --run-id review-verified --full --dry-run
+```
 
 ## Server setup
 
@@ -22,8 +41,6 @@ For eight tasks, provide at least 16 CPU cores and 32 GB RAM plus host overhead;
 Harbor's network-policy enforcement. The online doctor runs its probe.
 
 ```bash
-git clone --recurse-submodules git@github.com:YusufRoshdy/MERA-SWE.git
-cd MERA-SWE
 bash scripts/setup.sh
 cp .env.example .env
 chmod 600 .env
@@ -38,7 +55,7 @@ Each team member supplies their own credentials; they are never committed.
 ```bash
 uv run --locked mera-swe doctor
 uv run --locked mera-swe run --config configs/luna-verified.yaml \
-  --run-id yusuf-luna-pilot
+  --run-id luna-pilot
 ```
 
 The default pilot runs `go-001`, `py-001`, and `php-001`. Select exact tasks with
@@ -52,7 +69,7 @@ Run a long experiment inside `tmux` so an SSH disconnection does not stop it:
 ```bash
 tmux new -s mera-luna
 uv run --locked mera-swe run --config configs/luna-verified.yaml \
-  --run-id yusuf-luna-verified-001 --full --concurrency 8
+  --run-id luna-verified-001 --full --concurrency 8
 ```
 
 Detach with Ctrl-B then D; reconnect with `tmux attach -t mera-luna`. Keep the
@@ -83,10 +100,10 @@ and benchmark network restrictions remain unchanged.
 ## Results, recovery, and submission
 
 ```bash
-uv run --locked mera-swe status yusuf-luna-verified-001
-uv run --locked mera-swe resume yusuf-luna-verified-001 --audit-only
-uv run --locked mera-swe resume yusuf-luna-verified-001
-uv run --locked mera-swe finalize yusuf-luna-verified-001
+uv run --locked mera-swe status luna-verified-001
+uv run --locked mera-swe resume luna-verified-001 --audit-only
+uv run --locked mera-swe resume luna-verified-001
+uv run --locked mera-swe finalize luna-verified-001
 ```
 
 Each unique run lives in ignored `runs/<run-id>/`. Reusing a run ID is refused.
@@ -111,11 +128,11 @@ It rejects regrade output as an original model run. Original results are preserv
 when validation fails. Packaging does not upload anything to the challenge.
 
 ```bash
-uv run --locked mera-swe validate runs/yusuf-luna-verified-001/jobs/yusuf-luna-verified-001 \
-  --zip runs/yusuf-luna-verified-001/submission.zip
+uv run --locked mera-swe validate runs/luna-verified-001/jobs/luna-verified-001 \
+  --zip runs/luna-verified-001/submission.zip
 ```
 
-## Development and research
+## Development
 
 The host and task-agent runtimes pin Python 3.12.11, Harbor 0.22.0, Mini SWE Agent
 2.4.6, LiteLLM 1.98.0, and OpenAI SDK 2.54.0. `uv.lock` fixes host dependencies;
@@ -134,12 +151,6 @@ The tests use synthetic jobs, mocked API calls, and small local repositories.
 They do not run benchmark agents or query a paid model. GitHub CI also checks
 both full-run configurations without credentials. Read
 [CONTRIBUTING.md](CONTRIBUTING.md) before recording team experiments.
-
-The [research dossier](research/2026-10-03/README.md) contains the strategy,
-approach catalog, reading logs, and bibliography. Downloaded paper PDFs and source
-archives remain local and are excluded from Git; some dossier links point to those
-local materials. Original local experiment artifacts are also preserved outside
-the shared repository.
 
 Upstream references: [challenge starter](https://github.com/MERA-Evaluation/SWE-MERA-CHALLENGE),
 [Harbor](https://github.com/laude-institute/harbor),

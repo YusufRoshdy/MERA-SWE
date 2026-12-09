@@ -4,19 +4,17 @@
 `runs/<run-id>/`, which is excluded from Git. Store artifacts privately and record
 their location and hashes in your own run record.
 
-The original local experiments remain on the owner's laptop and are excluded from
-this repository. The submitted first baseline used Harbor 0.22.0, Mini SWE Agent
-2.4.6, GPT-6 Luna medium reasoning, one attempt per task, and one concurrent task.
-It passed 23/49 locally. The user reported the challenge score as **0.449**.
+The first submitted baseline used Harbor 0.22.0, Mini SWE Agent 2.4.6, GPT-6 Luna
+medium reasoning, one attempt per task, and one concurrent task. It passed 23/49
+locally. The reported challenge score was **0.449**.
 
 The second retained experiment used eight concurrent tasks, request retries,
 visible verification, and up to three repair cycles within each model attempt.
 All 49 attempts finished; the original job has 48 grading results, with 19 passes.
 `php-003` hit the verifier timeout. A separate saved-patch grading replay finished
-with reward 0; the original job and its missing reward remain unchanged. The
-user reported the submitted run's online challenge score as **0.4082** on
-6 October 2026, corresponding to **20/49** tasks. This is two tasks below the
-first baseline's reported online result, 22/49 (0.449 rounded).
+with reward 0. The reported online challenge score on 6 October 2026 was
+**0.4082**, corresponding to **20/49** tasks. The first baseline's reported online
+result was 22/49 (0.449 rounded).
 
 The separate grading replay used the unchanged patch and official test suite,
 with a 7200-second grading limit for local amd64 emulation. Its result is
